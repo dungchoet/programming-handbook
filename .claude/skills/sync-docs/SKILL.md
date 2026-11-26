@@ -24,8 +24,12 @@ After the notebook content changes, update all related documents in **one comple
 - The displayed text of the link matches the title `#` at the beginning of the file. 
 - No links to non-existing files. 
 - `INDEX.md` 
-- Each folder at the root of the repo has `SUMMARY.md` which is a notebook and has exactly one line: name, content, status, last checked. 
-- Only change when adding or deleting notebooks, or changing status. 
+- A book-style table of contents listing every note file. No tables, no status or last-checked columns. 
+- Title is `# Mục lục`. Each root folder with a `SUMMARY.md` is a notebook and gets one `##` heading with the notebook name, linking to its `SUMMARY.md`. 
+- Under each heading, every `NN-00-*.md` file is `- **Chương N.** [title](path)`; every `NN-MM-*.md` file is indented under its chapter as `- N.M. [title](path)`. Numbers have no leading zeros. 
+- The link text is the same as in that notebook's `SUMMARY.md`. If a file has no `#` title, use the file name without the number prefix and report it. 
+- Links are relative to the repo root, using `/`. 
+- Change whenever a notebook or note file is added, renamed, deleted, or retitled. 
 - `AGENTS.md` 
 - Only change when conventions change (naming, structure, process). Keep it short. 
 - Cross-links in other sections: find links pointing to renamed or deleted files (use search by old file name) and fix.
@@ -35,7 +39,7 @@ After the notebook content changes, update all related documents in **one comple
 4. **The "Check" line (date, version) at the top of the section:** is only updated when the user confirms the actual check. Do not manually fill in the date or version.
 
 5. **Final recheck:** 
-- All `NN-*.md` files in the notebook are in `SUMMARY.md`. 
+- All `NN-*.md` files in the notebook are in `SUMMARY.md` and in `INDEX.md`. 
 - The serial number does not overlap, does not jump incorrectly. 
 - All relative links in `SUMMARY.md` and `INDEX.md` point to the actual file.
 
