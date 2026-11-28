@@ -16,6 +16,7 @@ fn main() {
 ```
 
 Cụ thể:
+
 1. `let x = 5` tạo ô nhớ A. `let x = x + 1` đọc A, tính toán, rồi tạo ô nhớ B. Chúng là hai thực thể riêng biệt, chỉ tình cờ trùng tên.
 2. Trình biên dịch luôn chọn biến gần nhất trong phạm vi hiện tại. Ô nhớ B "che khuất" ô nhớ A. Từ dòng khai báo thứ hai trở đi, mọi lệnh dùng `x` đều trỏ vào B.
 3. Bạn không thể gọi lại biến `x` đầu tiên bằng cái tên `x` được nữa
@@ -24,6 +25,7 @@ Cụ thể:
 ## Shadowing và khả biến
 
 Hai điểm khác biệt giữa kỹ thuật shadowing và khả biến:
+
 - Dùng `mut` thì chỉ có một ô nhớ duy nhất bị ghi đè giá trị, Shadowing **tạo ô nhớ mới**
 - Shadowing cho phép thay đổi cả kiểu dữ liệu vì khởi tạo ô nhớ mới, ví dụ:
 
@@ -34,7 +36,7 @@ Hai điểm khác biệt giữa kỹ thuật shadowing và khả biến:
 let spaces = "   ";        // &str
 let spaces = spaces.len(); // usize - biến mới, kiểu mới, che khuất spaces đầu tiên
 
-/* 
+/*
   Dùng `mut` cho trường hợp dưới đây sẽ lỗi `E0308: mismatched types`
   vì `mut` giữ nguyên kiểu dữ liệu ban đầu của ô nhớ, không cho phép đổi kiểu.
  */
@@ -43,6 +45,7 @@ spaces = spaces.len();    // usize, error `E0308: mismatched types`
 ```
 
 ## Phạm vi của shadowing
+
 Shadowing không xóa biến cũ - nó chỉ tạm thời che khuất biến đó. Khi thoát khỏi khối `{}` nơi biến mới được khai báo, biến bị che khuất hiện hình trở lại, mang đúng giá trị cũ của nó.
 
 Cơ chế này cho phép tái sử dụng một cái tên qua nhiều bước biến đổi dữ liệu, mà vẫn kiểm soát được chính xác biến nào đang "sống" tại mỗi thời điểm - không cần lo lắng về việc vô tình ghi đè hay rò rỉ giá trị ra ngoài phạm vi mong muốn.
