@@ -248,12 +248,13 @@ int main(void) {
 }
 ```
 
-Lỗi phổ biến khi quản lý thủ công vùng nhớ:
+**Hành vi không xác định** (undefined behavior) là khi chương trình làm điều mà chuẩn C không quy định kết quả. Nó có thể dừng đột ngột, cho kết quả sai, hoặc trông như vẫn chạy đúng rồi mới hỏng ở chỗ khác.
 
-1. Không gọi free: lỗi memory leak.
-2. free trước khi biến được dùng : phần chương trình còn lại trỏ vào vùng nhớ không xác định
-3. Gọi free 2 lần : hành vi không xác định gây vỡ chương trình.
-4. Dùng con trỏ sau khi đã free (Dangling pointer)
+Ba lỗi phổ biến khi quản lý bộ nhớ thủ công:
+
+1. **Quên giải phóng** (memory leak): không gọi `free`, vùng nhớ bị chiếm cho đến khi chương trình kết thúc.
+2. **Dùng sau khi giải phóng** (use after free): sau `free`, con trỏ trở thành con trỏ treo (dangling pointer); đọc hoặc ghi qua nó là hành vi không xác định.
+3. **Giải phóng hai lần** (double free): gọi `free` hai lần trên cùng một vùng nhớ cũng là hành vi không xác định.
 
 C trao cho lập trình viên quyền kiểm soát bộ nhớ tuyệt đối - nhưng cũng đặt toàn bộ trách nhiệm lên vai họ. Không có cơ chế kiểm tra runtime, không có rào chắn nào ngăn việc ghi vượt quá vùng nhớ đã cấp, và mọi sai sót đều dẫn đến hành vi không xác định. Chính sự tự do này biến C thành ngôn ngữ nguy hiểm bậc nhất khi xét về an toàn bộ nhớ.
 

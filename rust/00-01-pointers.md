@@ -6,6 +6,8 @@ Hãy tưởng tượng bạn có một dãy tủ đựng đồ được đánh s
 
 Trong máy tính, dữ liệu được lưu trong các ô nhớ, và mỗi ô nhớ đều có một "địa chỉ". Bình thường, khi lập trình, bạn làm việc trực tiếp với giá trị (ví dụ: lấy số 5 trong tủ ra tính). Nhưng pointer cho phép bạn làm việc với **vị trí** của dữ liệu thay vì dữ liệu đó.
 
+Cụ thể, mỗi ô nhớ chứa được 1 **byte** (8 bit), và **địa chỉ** là số thứ tự của ô đó. Giá trị lớn hơn chiếm nhiều ô liền nhau, ví dụ `int` thường chiếm 4 byte; địa chỉ của giá trị là địa chỉ của ô đầu tiên.
+
 > Con trỏ chỉ ghi địa chỉ — nó không chứa dữ liệu. Dữ liệu thực sự nằm ở hai vùng nhớ chính: stack và heap, chương tiếp theo sẽ nói về vấn đề này.
 
 ## Tại sao cần dùng pointer?

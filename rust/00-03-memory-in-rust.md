@@ -2,6 +2,8 @@
 
 [Bài trước](00-02-stack-and-heap.md) cho thấy hai hướng quen thuộc: tự giải phóng như C, hoặc giao cho garbage collector. Hướng đầu cho toàn quyền kiểm soát nhưng dễ sai. Hướng sau an toàn hơn nhưng tốn thêm tài nguyên lúc chạy.
 
+**Lúc biên dịch** (compile time) là khi trình biên dịch đọc mã nguồn và tạo ra chương trình. **Lúc chạy** (runtime) là khi chương trình đó được thực thi. Lỗi bị phát hiện lúc biên dịch thì chưa kịp đến tay người dùng.
+
 Rust đi hướng khác: trình biên dịch xác định **ngay lúc biên dịch** vị trí mà mỗi vùng nhớ được giải phóng. Bộ quy tắc làm nên điều đó gọi là **ownership** (quyền sở hữu): mỗi giá trị có một nơi chịu trách nhiệm, khi nơi đó hết tồn tại thì giá trị được dọn dẹp.
 
 ## Một ví dụ
