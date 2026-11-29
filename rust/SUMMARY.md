@@ -3,7 +3,7 @@
 - [Giới thiệu](00-00-Introduction.md)
   - [Pointers](00-01-pointers.md)
   - [Stack và heap](00-02-stack-and-heap.md)
-  - [Ownership](00-03-ownership.md)
+  - [Rust quản lý bộ nhớ thế nào](00-03-memory-in-rust.md)
 - [Biến và tính khả biến](01-00-variables-and-mutability.md)
   - [Tính khả biến](01-01-mutability.md)
   - [Shadowing](01-02-shadowing.md)
@@ -19,3 +19,4 @@
   - [Tham số](03-02-parameters.md)
   - [Câu lệnh và biểu thức](03-03-statements-and-expressions.md)
   - [Giá trị trả về](03-04-return-values.md)
+- [Ownership](04-00-ownership.md)

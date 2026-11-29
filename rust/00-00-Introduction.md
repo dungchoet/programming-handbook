@@ -12,6 +12,6 @@ Chương này trả lời ba câu hỏi:
 
 - [Pointers](00-01-pointers.md): con trỏ, địa chỉ và giải tham chiếu, minh hoạ bằng C.
 - [Stack và heap](00-02-stack-and-heap.md): hai cách tổ chức bộ nhớ và những rủi ro khi quản lý thủ công.
-- [Ownership](00-03-ownership.md): bộ quy tắc giúp Rust tránh các lỗi đó ngay lúc biên dịch.
+- [Rust quản lý bộ nhớ thế nào](00-03-memory-in-rust.md): nguyên lý giúp Rust tránh các lỗi đó.
 
-Nếu đã quen với con trỏ, stack và heap từ ngôn ngữ khác, bạn có thể chuyển thẳng đến Ownership.
+Nếu đã quen với con trỏ, stack và heap từ ngôn ngữ khác, bạn có thể chuyển thẳng đến bài cuối. Chi tiết về ownership nằm ở [chương 4](04-00-ownership.md).

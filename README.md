@@ -29,6 +29,7 @@ so-tay-lap-trinh/
 2. Cập nhật `SUMMARY.md`.
 
 **Formatting:** Chạy `npx prettier --write .`, máy đã cài Node
+
 ## Cấu trúc một sổ tay
 
 ```
