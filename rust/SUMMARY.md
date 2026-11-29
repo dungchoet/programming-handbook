@@ -2,8 +2,9 @@
 
 - [Giới thiệu](00-00-Introduction.md)
   - [Pointers](00-01-pointers.md)
-  - [Stack và heap](00-02-stack-and-heap.md)
-  - [Rust quản lý bộ nhớ thế nào](00-03-memory-in-rust.md)
+  - [Stack](00-02-stack.md)
+  - [Heap](00-03-heap.md)
+  - [Sơ lược quản lý bộ nhớ trong Rust](00-04-memory-in-rust.md)
 - [Biến và tính khả biến](01-00-variables-and-mutability.md)
   - [Tính khả biến](01-01-mutability.md)
   - [Shadowing](01-02-shadowing.md)

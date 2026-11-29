@@ -8,7 +8,7 @@
 | Thủ công (C)                 | Lập trình viên                                       | Dễ quên giải phóng, giải phóng sớm hoặc giải phóng hai lần |
 | Ownership (Rust)             | Chương trình, tại vị trí do trình biên dịch xác định | Phải viết code theo đúng quy tắc                           |
 
-Quy tắc ownership được kiểm tra lúc biên dịch: vi phạm thì không biên dịch được, và chương trình không chạy chậm đi. Nên đọc [Stack và heap](00-02-stack-and-heap.md) trước.
+Quy tắc ownership được kiểm tra lúc biên dịch: vi phạm thì không biên dịch được, và chương trình không chạy chậm đi. Nên đọc [Stack](00-02-stack.md) và [Heap](00-03-heap.md) trước.
 
 ## Ba quy tắc
 

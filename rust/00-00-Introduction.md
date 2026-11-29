@@ -1,21 +1,11 @@
 # Giới thiệu
 
-Rust quản lý bộ nhớ mà không cần garbage collector, cũng không bắt bạn tự giải phóng. Để hiểu vì sao làm được như vậy, bạn cần nắm vài khái niệm nền về bộ nhớ.
+Chương này giới thiệu kiến thức nền tảng trước khi học Rust: dữ liệu và bộ nhớ. Hiểu phần này giúp bạn hình dung nguyên lý hoạt động của Rust.
 
-Sổ tay dành cho người đã biết lập trình cơ bản (biến, hàm, vòng lặp). Bạn không cần biết trước C.
+Chương bắt đầu với [pointer (con trỏ)](00-01-pointers.md), thứ ghi lại địa chỉ của dữ liệu thay vì chính dữ liệu. Bạn sẽ thấy vì sao cần đến nó, dùng nó ra sao, và vì sao một địa chỉ sai có thể làm hỏng cả chương trình.
 
-Chương này trả lời ba câu hỏi:
+Mỗi giá trị trong chương trình đều phải nằm ở đâu đó trong bộ nhớ, trong một khoảng thời gian nhất định. 2 chương này tìm hiểu hai cách tổ chức bộ nhớ: [Stack](00-02-stack.md) và [Heap](00-03-heap.md). Đây là khái niệm chung của mọi ngôn ngữ — chúng chỉ khác nhau ở chỗ ai quyết định đặt dữ liệu vào đâu và ai dọn dẹp.
 
-1. Chương trình tìm đến dữ liệu bằng cách nào?
-2. Dữ liệu nằm ở đâu và sống đến khi nào?
-3. Ai chịu trách nhiệm dọn dẹp?
+Cuối cùng, chương giới thiệu sơ lược [cách Rust quản lý bộ nhớ](00-04-memory-in-rust.md).
 
-Đọc theo thứ tự:
-
-- [Pointers](00-01-pointers.md): con trỏ, địa chỉ và giải tham chiếu, minh hoạ bằng C.
-- [Stack và heap](00-02-stack-and-heap.md): hai cách tổ chức bộ nhớ và những rủi ro khi quản lý thủ công.
-- [Rust quản lý bộ nhớ thế nào](00-03-memory-in-rust.md): nguyên lý giúp Rust tránh các lỗi đó.
-
-Nếu đã quen với con trỏ, stack và heap từ ngôn ngữ khác, bạn có thể chuyển thẳng đến bài cuối. Chi tiết về ownership nằm ở [chương 4](04-00-ownership.md).
-
-Ví dụ C chạy được trên [OneCompiler](https://onecompiler.com/c), ví dụ Rust trên [Rust Playground](https://play.rust-lang.org). Bạn chưa cần cài đặt gì.
+Ví dụ trong chương viết bằng C để thấy vấn đề gốc, rồi so sánh với cách Rust xử lý. Sau chương này, bạn sẽ hiểu vì sao chương [Ownership](04-00-ownership.md) tồn tại.
