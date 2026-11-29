@@ -1,5 +1,9 @@
 # Mục lục: Rust
 
+- [Giới thiệu](00-00-Introduction.md)
+  - [Pointers](00-01-pointers.md)
+  - [Stack và heap](00-02-stack-and-heap.md)
+  - [Ownership](00-03-ownership.md)
 - [Biến và tính khả biến](01-00-variables-and-mutability.md)
   - [Tính khả biến](01-01-mutability.md)
   - [Shadowing](01-02-shadowing.md)

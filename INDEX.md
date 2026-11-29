@@ -12,6 +12,10 @@
 
 ## [Rust](rust/SUMMARY.md)
 
+- **Chương 0.** [Giới thiệu](rust/00-00-Introduction.md)
+  - 0.1. [Pointers](rust/00-01-pointers.md)
+  - 0.2. [Stack và heap](rust/00-02-stack-and-heap.md)
+  - 0.3. [Ownership](rust/00-03-ownership.md)
 - **Chương 1.** [Biến và tính khả biến](rust/01-00-variables-and-mutability.md)
   - 1.1. [Tính khả biến](rust/01-01-mutability.md)
   - 1.2. [Shadowing](rust/01-02-shadowing.md)
