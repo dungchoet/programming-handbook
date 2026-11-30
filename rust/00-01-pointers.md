@@ -29,14 +29,14 @@ Có 3 lý do chính, giải thích bằng ví dụ đời thường:
 
 ## Ví dụ pointer trong ngôn ngữ C
 
-```c
+```cpp
 #include <stdio.h>
 
 int main(void) {
   int age = 25;
   // Khai báo biến `age` kiểu dữ liệu int giá trị 25
 
-  printf("Giá trị age:        %d\n", age);
+  printf("Giá trị của age:         %d\n", age);
   // In ra giá trị của `age` = 25
 
   int *p = &age;
@@ -46,47 +46,43 @@ int main(void) {
   //   int *p = &age;  -> khai báo: địa chỉ của `age` được đưa vào p
   //   *p              -> dereference: truy cập vùng nhớ của `age` để đọc hoặc ghi
 
-  printf("Giá trị của *p:     %d\n", *p);
+  printf("Giá trị p trỏ đến (age): %d\n", *p);
   // In ra giá trị của vùng nhớ mà p trỏ đến, chính là giá trị của `age` = 25
   // `*p` là phép dereference pointer p: truy cập đối tượng mà p đang trỏ tới.
 
-  printf("Giá trị của p:      %p\n", p);
+  printf("Địa chỉ của p:           %p\n", &p);
+  // Bản thân p cũng được cấp phát một ô nhớ để lưu địa chỉ của biến `age`
+  // Hình dung rằng tủ của `p` có địa chỉ là `&p`
+  // Bên trong tủ của `p` chứa địa chỉ của `age`
+
+  printf("Giá trị của p:           %p\n", p);
   // In ra giá trị của p, tức địa chỉ của `age`, ví dụ 0xffffe698c924
+  // Cần phân biệt địa chỉ của `p` và địa chỉ của `age`
   // Địa chỉ thường khác nhau giữa các lần chạy do ASLR:
   // hệ điều hành đặt stack ở vị trí ngẫu nhiên để chống khai thác lỗi
 
-  printf("Địa chỉ của age:    %p\n", &age);
+  printf("Địa chỉ của age:         %p\n", &age);
   // Tiếp tục in ra địa chỉ của biến `age`, giống dòng lệnh trên
 
   *p = 30;
   // Dereference rồi gán `age` thành 30, còn p không đổi
 
-  printf("age sau khi sửa:    %d\n", age);
+  printf("age sau khi sửa:         %d\n", age);
   // Giá trị của age sau khi sửa = 30
 
   return 0;
 }
 ```
 
-Sử dụng https://onecompiler.com/c, chạy đoạn mã C ở trên. Chú ý giá trị của p sẽ khác nhau giữa các lần chạy.
+Sử dụng https://onecompiler.com/c, chạy đoạn mã C ở trên. Chú ý giá trị của địa chỉ sẽ khác nhau giữa các lần chạy.
 
 Output:
 
 ```text
-Giá trị age:        25
-Giá trị của *p:     25
-Giá trị của p:      0xffffe698c924
-Địa chỉ của age:    0xffffe698c924
-age sau khi sửa:    30
-
-```
-
-Output lần chạy tiếp theo:
-
-```text
-Giá trị age:        25
-Giá trị của *p:     25
-Giá trị của p:      0xffffc8da7474
-Địa chỉ của age:    0xffffc8da7474
-age sau khi sửa:    30
+Giá trị của age:         25
+Giá trị p trỏ đến (age): 25
+Địa chỉ của p:           0xffffd25c3290
+Giá trị của p:           0xffffd25c329c
+Địa chỉ của age:         0xffffd25c329c
+age sau khi sửa:         30
 ```

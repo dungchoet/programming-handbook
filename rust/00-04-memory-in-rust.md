@@ -1,10 +1,10 @@
 # Sơ lược quản lý bộ nhớ trong Rust
 
-[Chương trước](00-03-heap.md) đã chỉ ra hai cách quản lý bộ nhớ quen thuộc: tự giải phóng như C (toàn quyền kiểm soát nhưng rất dễ sai), hoặc nhờ garbage collector dọn dẹp (an toàn hơn nhưng tốn thêm tài nguyên lúc chạy).
+[Chương trước](00-03-heap.md) đã chỉ ra hai cách quản lý bộ nhớ quen thuộc: tự giải phóng như C - toàn quyền kiểm soát nhưng rất dễ sai, hoặc nhờ garbage collector dọn dẹp - an toàn hơn nhưng tốn thêm tài nguyên lúc chạy.
 
-Để hiểu cách thứ ba, ta cần phân biệt hai khái niệm thời điểm. Compile time (thời điểm biên dịch) là lúc compiler (trình biên dịch) đọc mã nguồn và tạo ra chương trình. Runtime (thời điểm chạy) là khi chương trình đó thực sự hoạt động trên máy người dùng. Mọi lỗi bị phát hiện ở compile time đều bị chặn đứng, không bao giờ đến được tay người dùng.
+Để hiểu cách tiếp cận của Rust, ta cần phân biệt hai khái niệm thời điểm. **Compile time** (thời điểm biên dịch) là lúc **compiler** (trình biên dịch) đọc mã nguồn và tạo ra chương trình. **Runtime** (thời điểm chạy) là khi chương trình đó thực sự hoạt động trên máy người dùng.
 
-Rust chọn hướng đi thứ ba: đưa việc quản lý bộ nhớ về compile time. Compiler sẽ tính toán và "chèn" sẵn các lệnh giải phóng bộ nhớ vào đúng chỗ.
+Rust chọn hướng đi _quản lý bộ nhớ ở compile time_. Compiler sẽ tính toán và "chèn" sẵn các lệnh giải phóng bộ nhớ vào đúng chỗ. Mọi lỗi bị phát hiện ở compile time đều bị chặn đứng.
 
 ## Giới thiệu cách tiếp cận của Rust
 

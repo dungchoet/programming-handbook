@@ -17,9 +17,10 @@ Bạn không thể rút một chiếc đĩa ở giữa ra. Muốn lấy chiếc 
 Kích thước của stack không phải là một con số cố định cho mọi trường hợp, mà phụ thuộc vào hệ điều hành và loại luồng đang chạy. Đây là một đặc điểm quan trọng, vì nó giải thích tại sao một chương trình có thể chạy tốt trên máy này nhưng lại bị lỗi stack overflow (tràn stack) trên máy khác.
 
 Dưới đây là kích thước stack phổ biến ở các hệ điều hành:
-- Linux	: 8 MB
-- macOS	: 8 MB
-- Windows	: 1 MB
+
+- Linux : 8 MB
+- macOS : 8 MB
+- Windows : 1 MB
 
 ## Cách hoạt động
 
@@ -72,9 +73,9 @@ Vì khay nào đặt sau thì luôn được dỡ trước — chương trình c
 
 Bài tiếp theo, [Heap](00-03-heap.md), nói về vùng nhớ dành cho dữ liệu không vừa với quy tắc của stack.
 
-
 ## Ví dụ khai báo biến trên Stack với C
-```c
+
+```cpp
 #include <stdio.h>
 #include <stdbool.h>
 
@@ -84,7 +85,7 @@ int main() {
 
   double so_thuc = 3.14; // 8 byte trên stack
   printf("so_thuc   = %.2f\n", so_thuc);
-  
+
   char ky_tu = 'A'; // 1 byte trên stack
   printf("ky_tu     = %c\n", ky_tu);
 
@@ -96,9 +97,12 @@ int main() {
 ```
 
 Output
+
 ```
 so_nguyen = 42
 so_thuc   = 3.14
 ky_tu     = A
 sai       = 0
 ```
+
+> Các biến khai báo trên stack được thu hồi một cách tự động khi kết thúc hàm, đây là sự kết hợp giữa cơ chế của stack và thiết kế của ngôn ngữ lập trình cùng kiến trúc phần cứng. Với người mới học, sự tiện lợi này vô tình khiến việc quản lý bộ nhớ không được nghĩ đến ngay từ đầu. Tuy nhiên, tư duy về cách quản lý bộ nhớ mới chính là nền tảng để thiết kế một chương trình tốt: nó quyết định cách dữ liệu được tổ chức, chia sẻ và thu hồi an toàn. Chương tiếp theo nói về heap sẽ cho một cái nhìn sâu hơn về quản lý bộ nhớ.
