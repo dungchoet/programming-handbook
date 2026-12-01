@@ -1,6 +1,6 @@
 # Câu lệnh và biểu thức
 
-Thân hàm gồm một loạt **câu lệnh** (statement) và có thể kết thúc bằng một **biểu thức** (expression). Rust là ngôn ngữ dựa trên biểu thức, nên phân biệt hai khái niệm này rất quan trọng:
+Thân hàm gồm một loạt **statement** (câu lệnh) và có thể kết thúc bằng một **expression** (biểu thức). Rust là ngôn ngữ dựa trên biểu thức, nên phân biệt hai khái niệm này rất quan trọng:
 
 - **Câu lệnh** thực hiện một hành động và **không trả về giá trị**.
 - **Biểu thức** cho ra một giá trị.

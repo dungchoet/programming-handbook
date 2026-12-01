@@ -16,7 +16,7 @@ Có 3 lý do chính, giải thích bằng ví dụ đời thường:
 
 2.  **Thay đổi dữ liệu gốc**: Bạn chụp ảnh bảng tin của trường rồi gửi cho mọi người. Họ viết thêm ghi chú vào bức ảnh — bảng thông báo gốc vẫn không hề thay đổi. Nhưng nếu bạn chỉ đúng vị trí bảng thông báo thật, họ có thể viết thẳng lên bảng. Nhờ vậy, nhiều người cùng xem và sửa một dữ liệu duy nhất.
 
-3.  **Xây dựng cấu trúc linh hoạt:** Tưởng tượng một đoàn tàu, mỗi toa tàu có một móc nối chỉ đến toa phía sau. Đây chính là cách pointer tạo ra các cấu trúc dữ liệu động như danh sách liên kết (linked list) hay cây (tree) – những thứ không thể tạo ra nếu chỉ dùng các biến thông thường.
+3.  **Xây dựng cấu trúc linh hoạt:** Tưởng tượng một đoàn tàu, mỗi toa tàu có một móc nối chỉ đến toa phía sau. Đây chính là cách pointer tạo ra các cấu trúc dữ liệu động như linked list (danh sách liên kết) hay tree (cây) – những thứ không thể tạo ra nếu chỉ dùng các biến thông thường.
 
 ## Các thao tác cơ bản với pointer
 
@@ -25,7 +25,7 @@ Có 3 lý do chính, giải thích bằng ví dụ đời thường:
 - Gán địa chỉ: Chép địa chỉ ấy lên tờ giấy. Từ giờ, tờ giấy "trỏ" đến tủ đó.
 - Truy cập dữ liệu: Đi theo địa chỉ trên tờ giấy đến đúng tủ và mở ra lấy đồ.
 
-> **Lưu ý an toàn:** pointer rất mạnh nhưng cũng nguy hiểm. Tờ giấy không ghi địa chỉ nào là **null pointer**. Tờ giấy ghi địa chỉ của một tủ đã bị dỡ bỏ là **dangling pointer** (con trỏ treo). Đi theo một trong hai đều là lỗi. Nếu ghi địa chỉ sai, bạn có thể mở nhầm tủ và phá hỏng dữ liệu mà không hề có cảnh báo. Còn khi chương trình truy cập vùng nhớ không được phép, hệ điều hành sẽ chặn và dừng nó (lỗi "segmentation fault"). Vì vậy, khi dùng pointer, bạn phải chắc chắn rằng địa chỉ đó là hợp lệ và trỏ đến đúng vùng nhớ mà mình được phép truy cập.
+> **Lưu ý an toàn:** pointer rất mạnh nhưng cũng nguy hiểm. Tờ giấy không ghi địa chỉ nào là **null pointer** (con trỏ null). Tờ giấy ghi địa chỉ của một tủ đã bị dỡ bỏ là **dangling pointer** (con trỏ treo). Đi theo một trong hai đều là lỗi. Nếu ghi địa chỉ sai, bạn có thể mở nhầm tủ và phá hỏng dữ liệu mà không hề có cảnh báo. Còn khi chương trình truy cập vùng nhớ không được phép, hệ điều hành sẽ chặn và dừng nó (**segmentation fault** — lỗi truy cập vùng nhớ không hợp lệ). Vì vậy, khi dùng pointer, bạn phải chắc chắn rằng địa chỉ đó là hợp lệ và trỏ đến đúng vùng nhớ mà mình được phép truy cập.
 
 ## Ví dụ pointer trong ngôn ngữ C
 

@@ -1,11 +1,11 @@
 # Biến và tính khả biến
 
-Chương này giải quyết việc lưu trữ và thay đổi dữ liệu trong Rust: khi nào một giá trị được phép thay đổi, khi nào không, và trình biên dịch bảo vệ ta khỏi những thay đổi ngoài ý muốn như thế nào. Đây là nền tảng cho các chương sau về kiểu dữ liệu và quyền sở hữu.
+Chương này giải quyết câu hỏi đầu tiên khi viết Rust: gắn một giá trị vào một cái tên, rồi khi nào được phép đổi giá trị đó?
 
-Ba nội dung chính:
+Nội dung mở đầu với [tính khả biến](01-01-mutability.md).
 
-- **Biến và tính khả biến.** Biến trong Rust bất biến theo mặc định; muốn gán lại phải khai báo bằng `let mut`. Cách này giúp code dễ suy luận và an toàn khi chạy song song.
-- **Shadowing.** Dùng lại `let` để tạo biến mới cùng tên, che biến cũ trong phạm vi hiện tại. Khác `mut` ở chỗ có thể đổi kiểu và vẫn giữ được tính bất biến sau khi biến đổi.
-- **Hằng số.** Khai báo bằng `const`, luôn bất biến, bắt buộc có kiểu và có thể đặt ở phạm vi toàn cục. Hằng số phù hợp cho những giá trị cố định dùng chung trong chương trình.
+Tiếp theo là [shadowing](01-02-shadowing.md) trình bày cách tạo biến mới trùng tên, che biến cũ trong phạm vi hiện tại.
 
-Sau chương này, bạn sẽ biết chọn `let`, `let mut` hay `const` cho từng tình huống.
+Cuối cùng, cách khai báo [hằng số](01-03-constants.md).
+
+Sau chương này, bạn sẽ biết dùng `let`, `let mut` hay `const` cho từng tình huống.

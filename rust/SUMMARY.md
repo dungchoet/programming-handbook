@@ -21,3 +21,4 @@
   - [Câu lệnh và biểu thức](03-03-statements-and-expressions.md)
   - [Giá trị trả về](03-04-return-values.md)
 - [Ownership](04-00-ownership.md)
+- [Phụ lục A: Thuật ngữ và bản dịch](appendix-a-terms-translation.md)

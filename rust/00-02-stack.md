@@ -10,7 +10,7 @@ Hãy tưởng tượng stack giống như một chồng đĩa. Bạn chỉ có t
 - Lấy đĩa trên cùng xuống.
 
 Bạn không thể rút một chiếc đĩa ở giữa ra. Muốn lấy chiếc đĩa ở dưới, bạn phải dỡ hết những chiếc đĩa đang đè lên nó trước.
-Đây là quy tắc "vào sau, ra trước" (tiếng Anh: LIFO — Last In, First Out).
+Đây là quy tắc LIFO — Last In, First Out (vào sau, ra trước).
 
 ![00-02-stack-lifo](img/00-02-stack-lifo.png)
 

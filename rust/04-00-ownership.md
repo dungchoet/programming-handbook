@@ -12,13 +12,13 @@ Quy tắc ownership được kiểm tra lúc biên dịch: vi phạm thì không
 
 ## Ba quy tắc
 
-1. Mỗi giá trị đều có một **chủ sở hữu** (owner).
+1. Mỗi giá trị đều có một **owner** (chủ sở hữu).
 2. Tại một thời điểm chỉ có một chủ sở hữu.
-3. Khi chủ sở hữu ra khỏi phạm vi, giá trị bị huỷ (drop).
+3. Khi chủ sở hữu ra khỏi phạm vi, giá trị bị drop (huỷ).
 
 ## Phạm vi của biến
 
-**Phạm vi** (scope) là đoạn chương trình mà biến còn hợp lệ: từ lúc khai báo đến hết khối `{}` chứa nó.
+**scope** (phạm vi) là đoạn chương trình mà biến còn hợp lệ: từ lúc khai báo đến hết khối `{}` chứa nó.
 
 ```rust
 fn main() {
@@ -34,7 +34,7 @@ fn main() {
 
 Số nguyên, `bool` hay `char` có kích thước biết trước và nằm trên stack. Muốn thấy ownership quản lý dữ liệu trên heap, ta cần một kiểu như `String`.
 
-Chuỗi literal (`"hello"`) có nội dung biết lúc biên dịch, được gắn cố định vào chương trình và không sửa được. `String` lưu nội dung trên heap, nên chứa được văn bản chỉ biết lúc chạy (ví dụ người dùng nhập) và có thể thay đổi:
+Chuỗi ký tự cố định (`"hello"`) có nội dung biết lúc biên dịch, được gắn cố định vào chương trình và không sửa được. `String` lưu nội dung trên heap, nên chứa được văn bản chỉ biết lúc chạy (ví dụ người dùng nhập) và có thể thay đổi:
 
 ```rust
 fn main() {
@@ -88,7 +88,7 @@ first  (hết hiệu lực)
 second [con trỏ, 5, 5] ----> | h | e | l | l | o |
 ```
 
-Nếu cả hai biến còn hiệu lực, cùng một vùng nhớ sẽ bị giải phóng hai lần (double free). Vì vậy Rust vô hiệu hoá biến cũ. Thao tác này gọi là **move**.
+Nếu cả hai biến còn hiệu lực, cùng một vùng nhớ sẽ bị giải phóng hai lần. Vì vậy Rust vô hiệu hoá biến cũ. Thao tác này gọi là **move** (chuyển quyền sở hữu).
 
 ```rust
 fn main() {
@@ -102,7 +102,7 @@ fn main() {
 
 ### Clone
 
-Khi cần một bản sao độc lập của cả dữ liệu trên heap, gọi `clone`:
+Khi cần một bản sao độc lập của cả dữ liệu trên heap, gọi `clone` (sao chép độc lập):
 
 ```rust
 fn main() {
@@ -113,11 +113,11 @@ fn main() {
 }
 ```
 
-Rust không bao giờ tự sao chép sâu (deep copy). Thấy `clone` là biết chỗ đó có thể tốn kém.
+Rust không bao giờ tự thực hiện deep copy (sao chép sâu). Thấy `clone` là biết chỗ đó có thể tốn kém.
 
 ### Copy
 
-Giá trị nằm hoàn toàn trên stack thì chép rất rẻ. Kiểu của chúng cài đặt trait `Copy`: gán xong, biến cũ vẫn dùng được.
+Giá trị nằm hoàn toàn trên stack thì chép rất rẻ. Kiểu của chúng cài đặt trait `Copy` (sao chép): gán xong, biến cũ vẫn dùng được.
 
 ```rust
 fn main() {
@@ -201,7 +201,7 @@ fn measure(text: String) -> (String, usize) {
 }
 ```
 
-Cách này rườm rà. **Tham chiếu** (references) giải quyết việc đó: cho hàm dùng giá trị mà không lấy quyền sở hữu.
+Cách này rườm rà. **Tham chiếu** giải quyết việc đó: cho hàm dùng giá trị mà không lấy quyền sở hữu.
 
 ## Ghi nhớ
 

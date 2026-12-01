@@ -2,7 +2,7 @@
 
 ## Số thực
 
-Rust có hai kiểu số thực (floating-point): `f32` (32 bit) và `f64` (64 bit). Cả hai đều **có dấu**. Kiểu mặc định là `f64` vì trên CPU hiện đại tốc độ gần như tương đương `f32` nhưng có độ chính xác cao hơn.
+Rust có hai kiểu floating-point (số thực dấu phẩy động): `f32` (32 bit) và `f64` (64 bit). Cả hai đều **có dấu**. Kiểu mặc định là `f64` vì trên CPU hiện đại tốc độ gần như tương đương `f32` nhưng có độ chính xác cao hơn.
 
 ```rust
 fn main() {
@@ -36,7 +36,7 @@ Lưu ý:
 
 ## Bảng toán tử
 
-Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendix B của The Rust Book](https://doc.rust-lang.org/book/appendix-02-operators.html), dùng để tra cứu cho cả những kiểu không phải số. Cột **Trait** là trait cần cài đặt để nạp chồng (overload) toán tử cho kiểu của bạn; dấu `—` nghĩa là không nạp chồng được.
+Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendix B của The Rust Book](https://doc.rust-lang.org/book/appendix-02-operators.html), dùng để tra cứu cho cả những kiểu không phải số. Cột **Trait** là trait cần cài đặt để overload (nạp chồng) toán tử cho kiểu của bạn; dấu `—` nghĩa là không nạp chồng được.
 
 ### Số học
 
@@ -64,7 +64,7 @@ Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendi
 | `<=`    | `expr <= expr`   | Nhỏ hơn hoặc bằng                    | `PartialOrd` |
 | `>`     | `expr > expr`    | Lớn hơn                              | `PartialOrd` |
 | `>=`    | `expr >= expr`   | Lớn hơn hoặc bằng                    | `PartialOrd` |
-| `&&`    | `expr && expr`   | AND logic, đoản mạch (short-circuit) | —            |
+| `&&`    | `expr && expr`   | AND logic, short-circuit (đoản mạch) | —            |
 | `\|\|`  | `expr \|\| expr` | OR logic, đoản mạch                  | —            |
 | `!`     | `!expr`          | Phủ định logic hoặc đảo bit          | `Not`        |
 
@@ -88,19 +88,19 @@ Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendi
 | Toán tử | Ví dụ                                            | Ý nghĩa                                              | Trait        |
 | ------- | ------------------------------------------------ | ---------------------------------------------------- | ------------ |
 | `=`     | `var = expr`, `ident = type`                     | Gán / tương đương                                    | —            |
-| `&`     | `&expr`, `&mut expr`                             | Mượn (borrow)                                        | —            |
+| `&`     | `&expr`, `&mut expr`                             | borrow (mượn)                                        | —            |
 | `&`     | `&type`, `&mut type`, `&'a type`, `&'a mut type` | Kiểu tham chiếu                                      | —            |
-| `*`     | `*expr`                                          | Giải tham chiếu (dereference)                        | `Deref`      |
-| `*`     | `*const type`, `*mut type`                       | Con trỏ thô (raw pointer)                            | —            |
+| `*`     | `*expr`                                          | Giải tham chiếu                                      | `Deref`      |
+| `*`     | `*const type`, `*mut type`                       | raw pointer (con trỏ thô)                            | —            |
 | `!`     | `ident!(...)`, `ident!{...}`, `ident![...]`      | Gọi macro                                            | —            |
 | `?`     | `expr?`                                          | Lan truyền lỗi                                       | —            |
 | `.`     | `expr.ident`                                     | Truy cập trường                                      | —            |
 | `.`     | `expr.ident(expr, ...)`                          | Gọi phương thức                                      | —            |
 | `.`     | `expr.0`, `expr.1`                               | Truy cập phần tử tuple                               | —            |
-| `..`    | `..`, `expr..`, `..expr`, `expr..expr`           | Khoảng (range) không gồm đầu phải                    | `PartialOrd` |
+| `..`    | `..`, `expr..`, `..expr`, `expr..expr`           | range (khoảng) không gồm đầu phải                    | `PartialOrd` |
 | `..=`   | `..=expr`, `expr..=expr`                         | Khoảng gồm cả đầu phải                               | `PartialOrd` |
 | `..`    | `..expr`                                         | Cú pháp cập nhật struct                              | —            |
-| `..`    | `variant(x, ..)`, `struct_type { x, .. }`        | Pattern "bỏ qua phần còn lại"                        | —            |
+| `..`    | `variant(x, ..)`, `struct_type { x, .. }`        | Pattern (mẫu) "bỏ qua phần còn lại"                  | —            |
 | `...`   | `expr...expr`                                    | Pattern khoảng gồm hai đầu, đã lỗi thời (dùng `..=`) | —            |
 | `->`    | `fn(...) -> type`, `\|...\| -> type`             | Kiểu trả về của hàm và closure                       | —            |
 | `=>`    | `pat => expr`                                    | Một phần của nhánh `match`                           | —            |
@@ -122,7 +122,7 @@ Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendi
 
 | Ký hiệu                           | Ý nghĩa                                                         |
 | --------------------------------- | --------------------------------------------------------------- |
-| `'ident`                          | Tên lifetime hoặc nhãn vòng lặp                                 |
+| `'ident`                          | Tên lifetime (vòng đời) hoặc nhãn vòng lặp                      |
 | `1u8`, `2i32`, `3.0f64`, `4usize` | Số có hậu tố chỉ định kiểu                                      |
 | `"..."`                           | Chuỗi                                                           |
 | `r"..."`, `r#"..."#`              | Chuỗi thô, không xử lý ký tự escape                             |
@@ -131,7 +131,7 @@ Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendi
 | `'...'`                           | Ký tự (`char`)                                                  |
 | `b'...'`                          | Byte ASCII                                                      |
 | `\|...\| expr`                    | Closure                                                         |
-| `!`                               | Kiểu rỗng (never type) của hàm không bao giờ trả về             |
+| `!`                               | never type (kiểu rỗng) của hàm không bao giờ trả về             |
 | `_`                               | Pattern bỏ qua giá trị; cũng dùng để số nguyên dễ đọc (`1_000`) |
 
 ### Đường dẫn
@@ -142,13 +142,13 @@ Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendi
 | `::path`                                | Đường dẫn tuyệt đối tính từ gốc crate                                                |
 | `self::path`                            | Đường dẫn tương đối từ module hiện tại                                               |
 | `super::path`                           | Đường dẫn tương đối từ module cha                                                    |
-| `type::ident`, `<type as trait>::ident` | Hằng, hàm, kiểu liên kết (associated)                                                |
+| `type::ident`, `<type as trait>::ident` | Hằng, hàm, associated type (kiểu liên kết)                                           |
 | `<type>::...`                           | Item liên kết của kiểu không đặt tên trực tiếp được, ví dụ `<&T>::...`, `<[T]>::...` |
 | `trait::method(...)`                    | Chỉ rõ trait định nghĩa phương thức                                                  |
 | `type::method(...)`                     | Chỉ rõ kiểu định nghĩa phương thức                                                   |
 | `<type as trait>::method(...)`          | Chỉ rõ cả kiểu và trait                                                              |
 
-### Generic
+### Generic (tổng quát)
 
 | Ký hiệu                        | Ý nghĩa                                                                           |
 | ------------------------------ | --------------------------------------------------------------------------------- |
@@ -158,7 +158,7 @@ Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendi
 | `struct ident<...> ...`        | Định nghĩa struct generic                                                         |
 | `enum ident<...> ...`          | Định nghĩa enum generic                                                           |
 | `impl<...> ...`                | Định nghĩa khối `impl` generic                                                    |
-| `for<...> type`                | Ràng buộc lifetime bậc cao (higher-ranked)                                        |
+| `for<...> type`                | higher-ranked lifetime bound (ràng buộc lifetime bậc cao)                         |
 | `type<ident=type>`             | Gán kiểu liên kết cụ thể, ví dụ `Iterator<Item=T>`                                |
 
 ### Ràng buộc trait và lifetime
@@ -174,14 +174,14 @@ Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendi
 
 ### Macro và attribute
 
-| Ký hiệu                                     | Ý nghĩa                 |
-| ------------------------------------------- | ----------------------- |
-| `#[meta]`                                   | Attribute ngoài (outer) |
-| `#![meta]`                                  | Attribute trong (inner) |
-| `$ident`                                    | Thế biến trong macro    |
-| `$ident:kind`                               | Metavariable của macro  |
-| `$(...)...`                                 | Lặp trong macro         |
-| `ident!(...)`, `ident!{...}`, `ident![...]` | Gọi macro               |
+| Ký hiệu                                     | Ý nghĩa                            |
+| ------------------------------------------- | ---------------------------------- |
+| `#[meta]`                                   | outer attribute (attribute ngoài)  |
+| `#![meta]`                                  | inner attribute (attribute trong)  |
+| `$ident`                                    | Thế biến trong macro               |
+| `$ident:kind`                               | Metavariable (biến meta) của macro |
+| `$(...)...`                                 | Lặp trong macro                    |
+| `ident!(...)`, `ident!{...}`, `ident![...]` | Gọi macro                          |
 
 ### Chú thích
 
@@ -198,7 +198,7 @@ Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendi
 
 | Ký hiệu           | Ý nghĩa                                                                 |
 | ----------------- | ----------------------------------------------------------------------- |
-| `()`              | Tuple rỗng (unit), cả giá trị lẫn kiểu                                  |
+| `()`              | unit (tuple rỗng), cả giá trị lẫn kiểu                                  |
 | `(expr)`          | Biểu thức trong ngoặc                                                   |
 | `(expr,)`         | Biểu thức tuple một phần tử                                             |
 | `(type,)`         | Kiểu tuple một phần tử                                                  |

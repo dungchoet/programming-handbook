@@ -26,6 +26,12 @@ Inside a handbook, files are flat and numbered by chapter and section:
 - When adding or extending notes, put them in the matching chapter (or create a file following the numbering above) and update that handbook's `SUMMARY.md`.
 - When adding a new handbook, also add a line for it to `INDEX.md`.
 
+## Writing style
+
+- Prioritize English terms, followed by Vietnamese translations in parentheses. For example: `Pointer (con trỏ)`.
+- Whenever new content is written, any English term appearing for the first time within a given handbook must be accompanied by an explanation and recorded in a `terms-translation` file specific to that handbook.
+- Once an English term has been explained, no further explanation is required for subsequent occurrences.
+
 ## Git
 
 - Do not run any of these Git commands: `git commit`, `git push`, `git reset`, `git checkout`, `git restore`, `git clean`.

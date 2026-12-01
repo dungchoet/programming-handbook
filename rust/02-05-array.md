@@ -1,6 +1,6 @@
 # Mảng
 
-Mảng (array) gom nhiều giá trị **cùng kiểu** với độ dài **cố định**. Khác tuple ở hai điểm: mọi phần tử cùng kiểu và truy cập đồng nhất qua chỉ số.
+Kiểu array (mảng) gom nhiều giá trị **cùng kiểu** với độ dài **cố định**. Khác tuple ở hai điểm: mọi phần tử cùng kiểu và truy cập đồng nhất qua chỉ số.
 
 ```rust
 fn main() {

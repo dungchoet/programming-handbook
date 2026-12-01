@@ -1,6 +1,6 @@
 # Tham số
 
-**Tham số** (parameter) là biến nằm trong chữ ký hàm; **đối số** (argument) là giá trị cụ thể truyền vào khi gọi. Trong cách nói thường ngày, hai từ này hay được dùng lẫn cho nhau.
+Một **parameter** (tham số) là biến nằm trong chữ ký hàm; một **argument** (đối số) là giá trị cụ thể truyền vào khi gọi. Trong cách nói thường ngày, hai từ này hay được dùng lẫn cho nhau.
 
 ```rust
 fn main() {

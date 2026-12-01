@@ -1,21 +1,22 @@
-# Tính khả biến
+# Mutability
 
-Trong Rust, biến **bất biến** (immutable) theo mặc định. Đây là một trong những cách ngôn ngữ ép ta viết code an toàn và dễ suy luận hơn. Khi cần, ta vẫn có thể khai báo biến **khả biến** (mutable) bằng `mut`.
+Trong Rust, biến **immutable** (bất biến) theo mặc định. Đây là một trong những cách ngôn ngữ ép ta viết code an toàn và dễ suy luận hơn. Khi cần, ta vẫn có thể khai báo biến **mutable** (khả biến) bằng `mut`.
 
-## Bất biến
+## Immutable
 
-Khi một biến bất biến đã gắn với một giá trị, ta không thể gán giá trị khác cho nó:
+Khi một biến immutable đã gắn với một giá trị, ta không thể gán giá trị khác cho nó:
 
 ```rust
 fn main() {
   let x = 5;
   x = 6; // error `E0384: cannot assign twice to immutable variable`
+  println!("The value of x is: {x}");
 }
 ```
 
-## Khả biến
+## Mutable
 
-Thêm `mut` trước tên biến để cho phép gán lại:
+Thêm `mut` trước tên biến để cho phép gán lại giá trị khác cùng kiểu:
 
 ```rust
 fn main() {

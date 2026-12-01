@@ -16,7 +16,7 @@ fn main() {
   // Rust tự tính kích thước, cấp phát trên heap và chép "hello" vào đó.
   // `String` lưu sẵn độ dài nên không cần byte '\0' ở cuối.
   // Không có giá trị NULL phải kiểm tra:
-  // nếu cấp phát thất bại, mặc định chương trình dừng ngay (abort).
+  // nếu cấp phát thất bại, mặc định chương trình abort (dừng ngay).
 
   println!("{greeting}");
 } // greeting ra khỏi phạm vi, vùng nhớ được giải phóng tự động
@@ -35,7 +35,7 @@ Việc chuyển giao quyền quản lý bộ nhớ cho compiler mang lại 4 l�
 
 Rust quản lý bộ nhớ rất tốt nhưng vẫn có điểm yếu:
 
-- Những đảm bảo trên đúng với code Rust tiêu chuẩn. Nếu bạn dùng khối `unsafe` để can thiệp sâu ở mức hệ thống, bạn phải tự chịu trách nhiệm về bộ nhớ.
+- Những đảm bảo trên đúng với code Rust tiêu chuẩn. Nếu bạn dùng khối `unsafe` (khối mã không được kiểm tra an toàn) để can thiệp sâu ở mức hệ thống, bạn phải tự chịu trách nhiệm về bộ nhớ.
 - Rust ngăn chặn hầu hết lỗi, nhưng không thể ngăn 100% trường hợp nếu lập trình viên cố tình viết code để giữ dữ liệu sống mãi.
 
 Các quy tắc cụ thể được trình bày ở chương [Ownership](04-00-ownership.md), sau khi đã nắm cú pháp cơ bản.

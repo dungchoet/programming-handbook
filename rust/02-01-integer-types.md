@@ -1,6 +1,6 @@
 # Số nguyên
 
-Số nguyên (integer) là số không có phần thập phân. Rust có nhiều kiểu số nguyên, khác nhau ở **độ lớn** (số bit dùng để lưu) và **có dấu hay không**.
+Kiểu integer (số nguyên) là số không có phần thập phân. Rust có nhiều kiểu số nguyên, khác nhau ở **độ lớn** (số bit dùng để lưu) và **có dấu hay không**.
 
 ## Các kiểu số nguyên
 
@@ -13,10 +13,10 @@ Số nguyên (integer) là số không có phần thập phân. Rust có nhiều
 | 128-bit             | `i128`  | `u128`    |
 | Phụ thuộc kiến trúc | `isize` | `usize`   |
 
-- **Có dấu** (`i`, signed): lưu được số âm, số dương và 0.
-- **Không dấu** (`u`, unsigned): chỉ lưu số không âm.
+- **signed** (`i`, có dấu): lưu được số âm, số dương và 0.
+- **unsigned** (`u`, không dấu): chỉ lưu số không âm.
 
-Số có dấu được lưu theo dạng [bù hai](https://en.wikipedia.org/wiki/Two%27s_complement) (two's complement).
+Số có dấu được lưu theo dạng [two's complement](https://en.wikipedia.org/wiki/Two%27s_complement) (bù hai).
 
 Với `n` là số bit, khoảng giá trị của mỗi kiểu là:
 
@@ -50,10 +50,10 @@ Ví dụ:
 
 ## Tràn số nguyên
 
-Mỗi kiểu chỉ lưu được giá trị trong khoảng giới hạn của nó. Gán giá trị ngoài khoảng, ví dụ cho `u8` nhận `256`, sẽ gây **tràn số nguyên** (integer overflow). Rust xử lý khác nhau tùy chế độ biên dịch:
+Mỗi kiểu chỉ lưu được giá trị trong khoảng giới hạn của nó. Gán giá trị ngoài khoảng, ví dụ cho `u8` nhận `256`, sẽ gây **integer overflow** (tràn số nguyên). Rust xử lý khác nhau tùy chế độ biên dịch:
 
-- **Debug** (`cargo build`): có kiểm tra, chương trình **panic** ngay khi tràn.
-- **Release** (`cargo build --release`): không kiểm tra, Rust thực hiện **quấn vòng bù hai** (two's complement wrapping). Với `u8`, `256` thành `0`, `257` thành `1`…
+- **Debug** (`cargo build`): có kiểm tra, chương trình **panic** (dừng chương trình khẩn cấp) ngay khi tràn.
+- **Release** (`cargo build --release`): không kiểm tra, Rust thực hiện **two's complement wrapping** (quấn vòng bù hai). Với `u8`, `256` thành `0`, `257` thành `1`…
 
 Dựa vào hành vi quấn vòng là lỗi logic, nên tránh.
 

@@ -15,7 +15,7 @@ Khác với C, Rust không tự động đổi số nguyên hay con trỏ sang `
 
 ## Kiểu ký tự
 
-`char` là kiểu chữ cái nguyên thủy nhất, chiếm **4 byte** và lưu một **giá trị vô hướng Unicode** (Unicode scalar value):
+`char` là kiểu chữ cái nguyên thủy nhất, chiếm **4 byte** và lưu một **Unicode scalar value** (giá trị vô hướng Unicode):
 
 ```rust
 fn main() {
