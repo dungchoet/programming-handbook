@@ -21,3 +21,7 @@ Gọi hàm bằng tên kèm `()`. Khi chạy, chương trình in `Hello, world!`
 ## Quy ước đặt tên
 
 Tên hàm và tên biến dùng **snake case**: toàn chữ thường, các từ phân cách bằng `_`, ví dụ `another_function`, `print_labeled_measurement`. Viết kiểu `anotherFunction` sẽ bị lint `non_snake_case` cảnh báo.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-03-how-functions-work.html#functions)

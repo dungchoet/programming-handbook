@@ -93,3 +93,7 @@ fn main() {
   println!("{}", x.saturating_add(1));    // 255
 }
 ```
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-02-data-types.html#integer-types)

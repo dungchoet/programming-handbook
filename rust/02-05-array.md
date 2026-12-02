@@ -83,3 +83,7 @@ Trình biên dịch không biết trước người dùng sẽ nhập gì, nên 
 ## Mảng hay vector?
 
 Vector (`Vec<T>`, chương 8) tương tự mảng nhưng nội dung nằm trên heap nên co giãn được. Nếu chưa chắc độ dài có thay đổi hay không, hãy dùng vector; chỉ dùng mảng khi số phần tử cố định.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-02-data-types.html#the-array-type)

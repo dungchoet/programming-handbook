@@ -13,3 +13,7 @@ const THREE_HOURS_IN_SECONDS: u32 = 60 * 60 * 3;
 ```
 
 Hằng số có hiệu lực trong suốt thời gian chạy chương trình, trong phạm vi khai báo. Đặt tên cho các giá trị hard-code giúp người bảo trì hiểu ý nghĩa và chỉ cần sửa ở một chỗ khi giá trị thay đổi.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html#constants)

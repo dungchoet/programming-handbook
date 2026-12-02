@@ -64,3 +64,7 @@ fn main() {
   println!("The value of x is: {x}"); // in ra 6 của x #2
 }
 ```
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html#shadowing)

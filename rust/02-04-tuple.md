@@ -44,3 +44,7 @@ Tuple một phần tử cần dấu phẩy cuối: `(1,)`. Viết `(1)` chỉ l�
 ## Kiểu unit
 
 Tuple rỗng có tên riêng là **unit**, viết là `()`. Nó biểu diễn giá trị rỗng hoặc kiểu trả về rỗng: biểu thức không trả về giá trị nào sẽ ngầm trả `()`.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-02-data-types.html#the-tuple-type)

@@ -30,3 +30,7 @@ fn main() {
 - Khoảng hợp lệ: `U+0000`–`U+D7FF` và `U+E000`–`U+10FFFF`.
 
 Một `char` là một Unicode scalar value, **không** nhất thiết là một "ký tự" theo cảm nhận thông thường: chữ có dấu viết dạng tổ hợp, hay emoji ghép từ nhiều codepoint, sẽ gồm nhiều `char`. Chuỗi và cách xử lý UTF-8 được bàn ở chương 8.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-02-data-types.html)

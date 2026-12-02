@@ -25,3 +25,7 @@ fn main() {
   println!("The value of x is: {x}"); // 6
 }
 ```
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html)

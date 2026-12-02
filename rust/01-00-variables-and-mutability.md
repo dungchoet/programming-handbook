@@ -9,3 +9,7 @@ Tiếp theo là [shadowing](01-02-shadowing.md) trình bày cách tạo biến m
 Cuối cùng, cách khai báo [hằng số](01-03-constants.md).
 
 Sau chương này, bạn sẽ biết dùng `let`, `let mut` hay `const` cho từng tình huống.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html)

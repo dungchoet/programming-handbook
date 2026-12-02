@@ -57,3 +57,7 @@ fn max(a: i32, b: i32) -> i32 {
 ```
 
 Phần lớn hàm trả về biểu thức cuối một cách ngầm định; `return` dành cho trường hợp cần thoát giữa chừng, ví dụ trong một nhánh `if`.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-03-how-functions-work.html#functions-with-return-values)

@@ -27,3 +27,7 @@ fn print_labeled_measurement(value: i32, unit_label: char) {
 ```
 
 Lưu ý: `5` được truyền cho `value` kiểu `i32`, còn `'h'` cho `unit_label` kiểu `char`. Truyền sai kiểu là lỗi biên dịch, không phải lỗi lúc chạy.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-03-how-functions-work.html#parameters)

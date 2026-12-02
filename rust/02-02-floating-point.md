@@ -32,3 +32,7 @@ fn main() {
 Với số nguyên, phép chia và chia lấy dư có quy tắc riêng; xem [Số nguyên](02-01-integer-types.md).
 
 Danh sách đầy đủ toán tử và ký hiệu xem [Phụ lục B: Toán tử và ký hiệu](appendix-b-operators.md).
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-02-data-types.html#floating-point-types)

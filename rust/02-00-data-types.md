@@ -13,3 +13,7 @@ Sau đó, [Boolean và ký tự](02-03-boolean-and-character.md) giới thiệu 
 Cuối cùng, hai kiểu hợp nhất: [tuple](02-04-tuple.md) gom nhiều giá trị có thể khác kiểu, còn [mảng](02-05-array.md) gom nhiều giá trị cùng kiểu. Cả hai có độ dài cố định và truy cập bằng chỉ số.
 
 Sau chương này, bạn sẽ biết chọn kiểu cho từng loại dữ liệu và tránh hai lỗi thường gặp: tràn số nguyên và truy cập ngoài phạm vi mảng.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-02-data-types.html)

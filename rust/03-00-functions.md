@@ -11,3 +11,7 @@ Năm nội dung chính:
 - **Comments** (chú thích). `//` cho chú thích một dòng; chú thích dài cần thêm `//` ở mỗi dòng; `///` dành cho chú thích tài liệu.
 
 Sau chương này, bạn sẽ viết được hàm có tham số và giá trị trả về, biết dùng chú thích đúng chỗ, đồng thời hiểu vì sao thêm `;` lại gây lỗi `mismatched types`.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-03-how-functions-work.html)

@@ -33,3 +33,7 @@ fn main() {
 ```
 
 Khối này cho ra `4`, và giá trị đó được gắn vào `y`. Chú ý dòng `x + 1` **không có dấu chấm phẩy**: biểu thức không kết thúc bằng `;`. Thêm `;` vào cuối một biểu thức sẽ biến nó thành câu lệnh, và khi đó nó không còn trả về giá trị.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-03-how-functions-work.html#statements-and-expressions)
