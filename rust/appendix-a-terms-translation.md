@@ -15,12 +15,14 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | associated function                           | hàm liên kết                             |
 | attribute                                     | thuộc tính                               |
 | automatic referencing and dereferencing       | tự động tham chiếu và giải tham chiếu    |
+| bind                                          | ràng buộc (gán giá trị vào biến trong pattern) |
 | block                                         | khối mã                                  |
 | boolean                                       | luận lý                                  |
 | borrow                                        | mượn                                     |
 | branch                                        | rẽ nhánh                                 |
 | break                                         | thoát vòng lặp                           |
 | buffer overflow                               | tràn bộ đệm                              |
+| catch-all                                     | bắt tất cả                               |
 | clone                                         | sao chép độc lập                         |
 | closure                                       | giữ nguyên "closure"                     |
 | codepoint                                     | điểm mã                                  |
@@ -51,6 +53,8 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | drop                                          | huỷ                                      |
 | else                                          | ngược lại                                |
 | else if                                       | ngược lại nếu                            |
+| enum / enumeration                            | kiểu liệt kê                             |
+| exhaustive                                    | bao quát đầy đủ mọi trường hợp           |
 | expression                                    | biểu thức                                |
 | field                                         | trường                                   |
 | field init shorthand                          | viết tắt khởi tạo trường                 |
@@ -61,12 +65,15 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | function                                      | hàm                                      |
 | garbage collector                             | bộ thu gom rác                           |
 | generic                                       | tổng quát                                |
+| generic type parameter                        | tham số kiểu tổng quát                   |
 | getter                                        | phương thức truy xuất                    |
+| happy path                                    | luồng thuận lợi                          |
 | hard-code                                     | viết cứng giá trị                        |
 | heap                                          | vùng nhớ động                            |
 | heap manager                                  | bộ quản lý heap                          |
 | higher-ranked                                 | bậc cao                                  |
 | if                                            | nếu                                      |
+| if let                                        | giữ nguyên "if let"                      |
 | immutable                                     | bất biến                                 |
 | impl block                                    | khối triển khai (`impl`)                 |
 | index                                         | chỉ số                                   |
@@ -75,6 +82,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | integer overflow                              | tràn số nguyên                           |
 | iteration                                     | lần lặp                                  |
 | label                                         | nhãn                                     |
+| let...else                                    | giữ nguyên "let...else"                  |
 | lifetime                                      | vòng đời                                 |
 | LIFO (Last In, First Out)                     | vào sau, ra trước                        |
 | linked list                                   | danh sách liên kết                       |
@@ -96,6 +104,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | namespace                                     | không gian tên                           |
 | nested loop                                   | vòng lặp lồng nhau                       |
 | never type                                    | kiểu rỗng                                |
+| null                                          | giá trị rỗng (không có giá trị)          |
 | null pointer                                  | con trỏ null                             |
 | null terminator                               | ký tự kết thúc chuỗi (`'\0'`)            |
 | object                                        | đối tượng                                |
@@ -107,7 +116,10 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | panic                                         | dừng chương trình khẩn cấp               |
 | parameter                                     | tham số                                  |
 | pattern                                       | mẫu                                      |
+| pattern matching                              | so khớp mẫu                              |
+| placeholder                                   | ký tự giữ chỗ                            |
 | pointer                                       | con trỏ                                  |
+| prelude                                       | giữ nguyên "prelude"                     |
 | RAII (Resource Acquisition Is Initialization) | thu hồi tài nguyên gắn với vòng đời biến |
 | range                                         | khoảng                                   |
 | raw pointer                                   | con trỏ thô                              |
@@ -135,6 +147,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | string literal                                | chuỗi ký tự cố định                      |
 | struct / structure                            | cấu trúc                                 |
 | struct update syntax                          | cú pháp cập nhật struct                  |
+| syntactic sugar                               | đường cú pháp                            |
 | template                                      | bản mẫu                                  |
 | thread                                        | luồng                                    |
 | trait                                         | giữ nguyên "trait"                       |
@@ -150,6 +163,8 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | unsafe                                        | khối mã không được kiểm tra an toàn      |
 | unsigned                                      | không dấu                                |
 | use-after-free                                | dùng sau khi giải phóng                  |
+| variant                                       | biến thể                                 |
 | vector                                        | giữ nguyên "vector"                      |
 | while                                         | trong khi                                |
+| wildcard                                      | ký tự đại diện                           |
 | zero-width                                    | không độ rộng                            |
