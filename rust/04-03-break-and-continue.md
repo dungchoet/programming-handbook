@@ -52,4 +52,4 @@ Khi `number` chẵn, `continue` bỏ qua `println!` và quay lại đầu vòng 
 
 ## Nguồn
 
-- [The Rust Book, mục "Returning Values from Loops"](https://doc.rust-lang.org/book/ch03-05-control-flow.html#returning-values-from-loops)
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-05-control-flow.html#returning-values-from-loops)

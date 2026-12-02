@@ -32,6 +32,10 @@ Inside a handbook, files are flat and numbered by chapter and section:
 - Whenever new content is written, any English term appearing for the first time within a given handbook must be accompanied by an explanation and recorded in a `terms-translation` file specific to that handbook.
 - Once an English term has been explained, no further explanation is required for subsequent occurrences.
 
+## Sources
+
+- When citing a source, the link text must contain only the source name, for example `[The Rust Book](https://doc.rust-lang.org/book/)`. Do not add chapter titles, section names, or other text inside the square brackets, and leave the URL unchanged.
+
 ## Git
 
 - Do not run any of these Git commands: `git commit`, `git push`, `git reset`, `git checkout`, `git restore`, `git clean`.

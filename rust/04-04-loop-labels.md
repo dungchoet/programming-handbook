@@ -32,4 +32,4 @@ Nhãn dùng được với cả `loop`, `while` và `for`. Chỉ vòng `loop` m�
 
 ## Nguồn
 
-- [The Rust Book, mục "Disambiguating with Loop Labels"](https://doc.rust-lang.org/book/ch03-05-control-flow.html#disambiguating-with-loop-labels)
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-05-control-flow.html#disambiguating-with-loop-labels)

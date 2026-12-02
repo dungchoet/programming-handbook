@@ -214,4 +214,4 @@ Cách này rườm rà. **Tham chiếu** giải quyết việc đó: cho hàm d�
 
 ## Nguồn
 
-- [The Rust Book, mục "What Is Ownership?"](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html)
+- [The Rust Book](https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html)

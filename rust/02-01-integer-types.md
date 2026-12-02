@@ -48,6 +48,23 @@ Ví dụ:
 - Có thể thêm hậu tố kiểu: `57u8`, `1_000i64`.
 - Kiểu mặc định là `i32`. Dùng `usize`/`isize` khi đánh chỉ số collection.
 
+## Phép toán số nguyên
+
+Các toán tử `+`, `-`, `*`, `/`, `%` dùng được với số nguyên. Riêng phép chia và chia lấy dư có quy tắc khác số thực:
+
+- Chia hai số nguyên **cắt phần thập phân** về phía 0, không làm tròn: `-5 / 3` bằng `-1`.
+- `%` trả về số dư và giữ dấu của số bị chia: `-5 % 3` bằng `-2`.
+- Chia số nguyên cho `0` sẽ panic.
+
+```rust
+fn main() {
+  let quotient = -5 / 3;   // -1
+  let remainder = -5 % 3;  // -2
+}
+```
+
+Danh sách đầy đủ toán tử và ký hiệu xem [Phụ lục B: Toán tử và ký hiệu](appendix-b-operators.md).
+
 ## Tràn số nguyên
 
 Mỗi kiểu chỉ lưu được giá trị trong khoảng giới hạn của nó. Gán giá trị ngoài khoảng, ví dụ cho `u8` nhận `256`, sẽ gây **integer overflow** (tràn số nguyên). Rust xử lý khác nhau tùy chế độ biên dịch:

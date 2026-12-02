@@ -1,42 +1,8 @@
-# Số thực và phép toán
+# Phụ lục B: Toán tử và ký hiệu
 
-## Số thực
-
-Rust có hai kiểu floating-point (số thực dấu phẩy động): `f32` (32 bit) và `f64` (64 bit). Cả hai đều **có dấu**. Kiểu mặc định là `f64` vì trên CPU hiện đại tốc độ gần như tương đương `f32` nhưng có độ chính xác cao hơn.
-
-```rust
-fn main() {
-  let x = 2.0;      // f64
-  let y: f32 = 3.0; // f32
-}
-```
-
-Số thực lưu theo chuẩn IEEE-754 nên có sai số làm tròn: `0.1 + 0.2` không bằng đúng `0.3`. Khi cần tính chính xác tuyệt đối (ví dụ tiền tệ), dùng số nguyên hoặc thư viện chuyên dụng thay vì số thực.
-
-## Phép toán số học
-
-Rust hỗ trợ cộng, trừ, nhân, chia và chia lấy dư cho mọi kiểu số:
-
-```rust
-fn main() {
-  let sum = 5 + 10;
-  let difference = 95.5 - 4.3;
-  let product = 4 * 30;
-  let quotient = 56.7 / 32.2;
-  let truncated = -5 / 3;   // -1
-  let remainder = 43 % 5;   // 3
-}
-```
-
-Lưu ý:
-
-- Chia hai số nguyên **cắt phần thập phân** về phía 0, không làm tròn.
-- `%` trả về số dư và giữ dấu của số bị chia: `-5 % 3` bằng `-2`.
-- Chia số nguyên cho `0` sẽ panic; chia số thực cho `0.0` cho ra `inf` hoặc `NaN`.
+Phụ lục tập hợp toán tử và ký hiệu của Rust để tra cứu, tóm tắt Appendix B của sách Rust. Cột **Trait** là trait cần cài đặt để overload (nạp chồng) toán tử cho kiểu của bạn; dấu `—` nghĩa là không nạp chồng được.
 
 ## Bảng toán tử
-
-Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendix B của The Rust Book](https://doc.rust-lang.org/book/appendix-02-operators.html), dùng để tra cứu cho cả những kiểu không phải số. Cột **Trait** là trait cần cài đặt để overload (nạp chồng) toán tử cho kiểu của bạn; dấu `—` nghĩa là không nạp chồng được.
 
 ### Số học
 
@@ -222,3 +188,7 @@ Phần này và phần [Ký hiệu khác](#ký-hiệu-khác) tóm tắt [Appendi
 | `[type; len]`                                      | Kiểu mảng gồm `len` phần tử kiểu `type`                                                       |
 | `expr[expr]`                                       | Truy cập theo chỉ số; nạp chồng được bằng `Index`, `IndexMut`                                 |
 | `expr[..]`, `expr[a..]`, `expr[..b]`, `expr[a..b]` | Cắt slice, thực chất là truy cập theo chỉ số với `RangeFull`, `RangeFrom`, `RangeTo`, `Range` |
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/appendix-02-operators.html)

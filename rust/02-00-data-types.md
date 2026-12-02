@@ -6,7 +6,7 @@ Kiểu dữ liệu chia làm hai nhóm: **scalar** (vô hướng) là một giá
 
 Nội dung mở đầu với [số nguyên](02-01-integer-types.md), nhóm kiểu nhiều nhất: `i8` đến `i128`, `u8` đến `u128`, cùng `isize` và `usize` có độ lớn phụ thuộc kiến trúc. Bạn sẽ thấy khoảng giá trị của từng kiểu, cách viết literal và điều gì xảy ra khi phép tính vượt quá giới hạn.
 
-Tiếp theo là [số thực và phép toán](02-02-floating-point-and-numeric-operations.md), với `f32`, `f64` và các toán tử `+ - * / %` dùng chung cho mọi kiểu số.
+Tiếp theo là [số thực](02-02-floating-point.md), với `f32`, `f64` và cách xử lý sai số làm tròn. Toán tử và ký hiệu đầy đủ được gom ở [Phụ lục B](appendix-b-operators.md).
 
 Sau đó, [Boolean và ký tự](02-03-boolean-and-character.md) giới thiệu `bool` một byte và `char` bốn byte, đủ chỗ cho một giá trị Unicode.
 

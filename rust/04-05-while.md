@@ -22,4 +22,4 @@ Khi duyệt collection, [For](04-06-for.md) thường an toàn và gọn hơn `w
 
 ## Nguồn
 
-- [The Rust Book, mục "Streamlining Conditional Loops with while"](https://doc.rust-lang.org/book/ch03-05-control-flow.html#streamlining-conditional-loops-with-while)
+- [The Rust Book](https://doc.rust-lang.org/book/ch03-05-control-flow.html#streamlining-conditional-loops-with-while)
