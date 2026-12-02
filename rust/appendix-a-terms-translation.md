@@ -7,6 +7,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | abort                                         | dừng chương trình                        |
 | allocator                                     | bộ cấp phát                              |
 | AND logic / OR logic                          | phép AND logic / phép OR logic           |
+| API                                           | giao diện lập trình ứng dụng             |
 | argument                                      | đối số                                   |
 | arm                                           | nhánh                                    |
 | array                                         | mảng                                     |
@@ -22,7 +23,9 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | branch                                        | rẽ nhánh                                 |
 | break                                         | thoát vòng lặp                           |
 | buffer overflow                               | tràn bộ đệm                              |
+| byte                                          | byte                                     |
 | catch-all                                     | bắt tất cả                               |
+| char boundary                                 | ranh giới ký tự                          |
 | clone                                         | sao chép độc lập                         |
 | closure                                       | giữ nguyên "closure"                     |
 | codepoint                                     | điểm mã                                  |
@@ -31,6 +34,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | compile time                                  | thời điểm biên dịch                      |
 | compiler                                      | trình biên dịch                          |
 | compound                                      | hợp nhất                                 |
+| concatenation                                 | phép nối                                 |
 | condition                                     | điều kiện                                |
 | constant                                      | hằng số                                  |
 | constructor                                   | hàm khởi tạo                             |
@@ -38,12 +42,15 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | control flow                                  | luồng điều khiển                         |
 | copy                                          | sao chép                                 |
 | crash                                         | sập chương trình                         |
+| crate                                         | gói thư viện                             |
 | CWE (Common Weakness Enumeration)             | danh mục các điểm yếu phổ biến           |
 | dangling pointer                              | con trỏ treo                             |
 | data segment                                  | phân đoạn dữ liệu                        |
 | Debug / Release                               | chế độ gỡ lỗi / chế độ phát hành         |
 | debugger                                      | trình gỡ lỗi                             |
 | deep copy                                     | sao chép sâu                             |
+| denial-of-service (DoS)                       | từ chối dịch vụ                          |
+| deref coercion                                | ép giải tham chiếu tự động               |
 | dereference                                   | giải tham chiếu                          |
 | derive                                        | dẫn xuất (tự sinh cài đặt trait)         |
 | destructuring                                 | tách cấu trúc                            |
@@ -53,6 +60,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | drop                                          | huỷ                                      |
 | else                                          | ngược lại                                |
 | else if                                       | ngược lại nếu                            |
+| entry                                         | mục nhập                                 |
 | enum / enumeration                            | kiểu liệt kê                             |
 | exhaustive                                    | bao quát đầy đủ mọi trường hợp           |
 | expression                                    | biểu thức                                |
@@ -67,11 +75,16 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | generic                                       | tổng quát                                |
 | generic type parameter                        | tham số kiểu tổng quát                   |
 | getter                                        | phương thức truy xuất                    |
+| grapheme cluster                              | cụm ký tự hiển thị                       |
 | happy path                                    | luồng thuận lợi                          |
 | hard-code                                     | viết cứng giá trị                        |
+| hash function                                 | hàm băm                                  |
+| hash map                                      | bảng băm                                 |
+| hasher                                        | bộ băm                                   |
 | heap                                          | vùng nhớ động                            |
 | heap manager                                  | bộ quản lý heap                          |
 | higher-ranked                                 | bậc cao                                  |
+| homogeneous                                   | đồng nhất (cùng kiểu)                    |
 | if                                            | nếu                                      |
 | if let                                        | giữ nguyên "if let"                      |
 | immutable                                     | bất biến                                 |
@@ -81,6 +94,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | integer                                       | số nguyên                                |
 | integer overflow                              | tràn số nguyên                           |
 | iteration                                     | lần lặp                                  |
+| key                                           | khóa                                     |
 | label                                         | nhãn                                     |
 | let...else                                    | giữ nguyên "let...else"                  |
 | lifetime                                      | vòng đời                                 |
@@ -136,6 +150,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | shadowing                                     | che khuất (tạo biến mới trùng tên)       |
 | short-circuit                                 | đoản mạch                                |
 | signed                                        | có dấu                                   |
+| slice                                         | lát cắt                                  |
 | snake case                                    | giữ nguyên "snake case"                  |
 | stack                                         | ngăn xếp                                 |
 | stack overflow                                | tràn stack                               |
@@ -144,13 +159,16 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | statically typed                              | định kiểu tĩnh                           |
 | stderr (standard error)                       | luồng lỗi chuẩn                          |
 | stdout (standard output)                      | luồng xuất chuẩn                         |
+| string                                        | chuỗi                                    |
 | string literal                                | chuỗi ký tự cố định                      |
+| string slice                                  | lát cắt chuỗi                            |
 | struct / structure                            | cấu trúc                                 |
 | struct update syntax                          | cú pháp cập nhật struct                  |
 | syntactic sugar                               | đường cú pháp                            |
 | template                                      | bản mẫu                                  |
 | thread                                        | luồng                                    |
 | trait                                         | giữ nguyên "trait"                       |
+| trait object                                  | đối tượng trait                          |
 | tuple                                         | giữ nguyên "tuple"                       |
 | tuple struct                                  | cấu trúc tuple                           |
 | turbofish                                     | giữ nguyên "turbofish"                   |
@@ -163,8 +181,11 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | unsafe                                        | khối mã không được kiểm tra an toàn      |
 | unsigned                                      | không dấu                                |
 | use-after-free                                | dùng sau khi giải phóng                  |
+| UTF-8                                         | giữ nguyên "UTF-8"                       |
+| value                                         | giá trị                                  |
 | variant                                       | biến thể                                 |
 | vector                                        | giữ nguyên "vector"                      |
 | while                                         | trong khi                                |
 | wildcard                                      | ký tự đại diện                           |
+| wrapper                                       | lớp bọc                                  |
 | zero-width                                    | không độ rộng                            |
