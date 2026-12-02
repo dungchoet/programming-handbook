@@ -31,7 +31,7 @@ v.push(7);
 v.push(8);
 ```
 
-Các giá trị đều là `i32`, nên compiler suy ra `v` có kiểu `Vec<i32>` mà không cần chú thích. Vector chỉ chứa một kiểu; muốn chứa nhiều kiểu, xem [Vectors of Multiple Types](08-04-vectors-of-multiple-types.md).
+Các giá trị đều là `i32`, nên compiler suy ra `v` có kiểu `Vec<i32>` mà không cần chú thích. Vector chỉ chứa một kiểu; muốn chứa nhiều kiểu, xem [Vectors of Multiple Types](09-04-vectors-of-multiple-types.md).
 
 ## Vector bị drop khi ra khỏi phạm vi
 

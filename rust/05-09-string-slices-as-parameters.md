@@ -60,7 +60,7 @@ fn main() {
 }
 ```
 
-Slice này có kiểu `&[i32]`, hoạt động giống string slice: lưu tham chiếu tới phần tử đầu và độ dài. Cách dùng tương tự áp dụng cho các collection khác, như [Vectors](08-01-vectors.md).
+Slice này có kiểu `&[i32]`, hoạt động giống string slice: lưu tham chiếu tới phần tử đầu và độ dài. Cách dùng tương tự áp dụng cho các collection khác, như [Vectors](09-01-vectors.md).
 
 ## Tóm lại
 

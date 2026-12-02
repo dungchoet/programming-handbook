@@ -13,12 +13,12 @@ Các tính năng khác của Rust như pattern matching và enum cũng chịu �
 
 ## Nội dung chương
 
-- [Closures](12-01-closures.md)
-- [Closure Capture and Fn Traits](12-02-closure-capture-and-fn-traits.md)
-- [Iterators](12-03-iterators.md)
-- [Iterator Adapters](12-04-iterator-adapters.md)
-- [Iterators in Practice](12-05-iterators-in-practice.md)
-- [Performance of Iterators](12-06-performance-of-iterators.md)
+- [Closures](13-01-closures.md)
+- [Closure Capture and Fn Traits](13-02-closure-capture-and-fn-traits.md)
+- [Iterators](13-03-iterators.md)
+- [Iterator Adapters](13-04-iterator-adapters.md)
+- [Iterators in Practice](13-05-iterators-in-practice.md)
+- [Performance of Iterators](13-06-performance-of-iterators.md)
 
 ## Nguồn
 

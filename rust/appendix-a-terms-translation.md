@@ -5,6 +5,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | Thuật ngữ tiếng Anh                           | Dịch sang tiếng Việt                     |
 | --------------------------------------------- | ---------------------------------------- |
 | abort                                         | dừng chương trình                        |
+| absolute path                                 | đường dẫn tuyệt đối                      |
 | allocator                                     | bộ cấp phát                              |
 | AND logic / OR logic                          | phép AND logic / phép OR logic           |
 | anonymous function                            | hàm ẩn danh                              |
@@ -22,6 +23,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | automatic referencing and dereferencing       | tự động tham chiếu và giải tham chiếu    |
 | backtrace                                     | dấu vết ngăn xếp                         |
 | bad state                                     | trạng thái xấu                           |
+| binary crate                                  | crate nhị phân                           |
 | bind                                          | ràng buộc (gán giá trị vào biến trong pattern) |
 | blanket implementation                        | cài đặt phủ rộng                         |
 | block                                         | khối mã                                  |
@@ -39,6 +41,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | capture                                       | nắm giữ giá trị từ môi trường            |
 | catch-all                                     | bắt tất cả                               |
 | char boundary                                 | ranh giới ký tự                          |
+| child module                                  | module con                               |
 | clone                                         | sao chép độc lập                         |
 | closure                                       | giữ nguyên "closure"                     |
 | codepoint                                     | điểm mã                                  |
@@ -60,6 +63,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | copy                                          | sao chép                                 |
 | crash                                         | sập chương trình                         |
 | crate                                         | gói thư viện                             |
+| crate root                                    | gốc crate                                |
 | CWE (Common Weakness Enumeration)             | danh mục các điểm yếu phổ biến           |
 | dangling pointer                              | con trỏ treo                             |
 | dangling reference                            | tham chiếu treo                          |
@@ -72,6 +76,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | deep copy                                     | sao chép sâu                             |
 | default implementation                        | cài đặt mặc định                         |
 | denial-of-service (DoS)                       | từ chối dịch vụ                          |
+| dependency                                    | thư viện phụ thuộc                       |
 | deref coercion                                | ép giải tham chiếu tự động               |
 | dereference                                   | giải tham chiếu                          |
 | derive                                        | dẫn xuất (tự sinh cài đặt trait)         |
@@ -83,6 +88,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | drop                                          | huỷ                                      |
 | else                                          | ngược lại                                |
 | else if                                       | ngược lại nếu                            |
+| encapsulation                                 | đóng gói                                 |
 | entry                                         | mục nhập                                 |
 | enum / enumeration                            | kiểu liệt kê                             |
 | environment                                   | môi trường                               |
@@ -105,6 +111,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | generic                                       | tổng quát                                |
 | generic type parameter                        | tham số kiểu tổng quát                   |
 | getter                                        | phương thức truy xuất                    |
+| glob operator                                 | toán tử glob                             |
 | grapheme cluster                              | cụm ký tự hiển thị                       |
 | happy path                                    | luồng thuận lợi                          |
 | hard-code                                     | viết cứng giá trị                        |
@@ -128,6 +135,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | integer overflow                              | tràn số nguyên                           |
 | integration test                              | kiểm thử tích hợp                        |
 | invariant                                     | bất biến                                 |
+| item                                          | mục (hàm, struct, module, ...)           |
 | iteration                                     | lần lặp                                  |
 | iterator                                      | bộ lặp                                   |
 | iterator adapter                              | bộ điều hợp iterator                     |
@@ -136,6 +144,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | lazy                                          | lười (chỉ chạy khi được dùng)            |
 | length                                        | độ dài                                  |
 | let...else                                    | giữ nguyên "let...else"                  |
+| library crate                                 | crate thư viện                           |
 | lifetime                                      | vòng đời                                 |
 | lifetime annotation                           | chú thích vòng đời                       |
 | lifetime elision                              | lược bỏ vòng đời                         |
@@ -154,6 +163,9 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | method                                        | phương thức                              |
 | method syntax                                 | cú pháp phương thức                      |
 | mismatched types                              | kiểu không khớp                          |
+| module                                        | mô-đun                                   |
+| module system                                 | hệ thống module                          |
+| module tree                                   | cây module                               |
 | monomorphization                              | đơn hình hóa                             |
 | move                                          | chuyển quyền sở hữu                      |
 | move semantics                                | ngữ nghĩa chuyển quyền sở hữu            |
@@ -162,6 +174,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | mutable reference                             | tham chiếu khả biến                      |
 | namespace                                     | không gian tên                           |
 | nested loop                                   | vòng lặp lồng nhau                       |
+| nested path                                   | đường dẫn lồng nhau                      |
 | never type                                    | kiểu rỗng                                |
 | null                                          | giá trị rỗng (không có giá trị)          |
 | null pointer                                  | con trỏ null                             |
@@ -173,14 +186,21 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | overload                                      | nạp chồng                                |
 | owner                                         | chủ sở hữu                               |
 | ownership                                     | quyền sở hữu                             |
+| package                                       | gói                                      |
 | panic                                         | dừng chương trình khẩn cấp               |
 | parameter                                     | tham số                                  |
+| parent module                                 | module cha                               |
+| path                                          | đường dẫn                                |
 | pattern                                       | mẫu                                      |
 | pattern matching                              | so khớp mẫu                              |
 | placeholder                                   | ký tự giữ chỗ                            |
 | pointer                                       | con trỏ                                  |
 | prelude                                       | giữ nguyên "prelude"                     |
+| privacy                                       | tính riêng tư                            |
+| private                                       | riêng tư                                 |
 | propagate                                     | lan truyền                               |
+| public                                        | công khai                                |
+| public API                                    | API công khai                            |
 | question mark operator                        | toán tử `?`                              |
 | race condition                                | điều kiện tranh chấp                     |
 | RAII (Resource Acquisition Is Initialization) | thu hồi tài nguyên gắn với vòng đời biến |
@@ -188,18 +208,22 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | raw pointer                                   | con trỏ thô                              |
 | receiver                                      | đối tượng nhận                           |
 | recoverable error / unrecoverable error       | lỗi có thể phục hồi / lỗi không thể phục hồi |
+| re-export                                     | tái xuất                                 |
 | refactor                                      | tái cấu trúc                             |
 | reference                                     | tham chiếu                               |
+| relative path                                 | đường dẫn tương đối                      |
 | return                                        | trả về                                   |
 | rev                                           | đảo ngược                                |
 | runtime                                       | thời điểm chạy                           |
 | scalar                                        | vô hướng                                 |
 | scope                                         | phạm vi                                  |
 | segmentation fault                            | lỗi truy cập vùng nhớ không hợp lệ       |
+| server                                        | máy chủ                                  |
 | shadowed                                      | bị che khuất                             |
 | shadowing                                     | che khuất (tạo biến mới trùng tên)       |
 | shallow copy                                  | sao chép nông                            |
 | short-circuit                                 | đoản mạch                                |
+| sibling module                                | module anh em                            |
 | signed                                        | có dấu                                   |
 | slice                                         | lát cắt                                  |
 | snake case                                    | giữ nguyên "snake case"                  |

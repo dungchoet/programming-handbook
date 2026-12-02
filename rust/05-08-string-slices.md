@@ -26,7 +26,7 @@ fn first_word(s: &String) -> usize {
 
 `as_bytes` chuyển `String` thành mảng byte. `iter` trả về một **iterator** (bộ lặp) duyệt từng phần tử của mảng; `enumerate` bọc iterator đó và sinh ra các cặp `(chỉ số, tham chiếu tới phần tử)`. Vòng `for` dùng pattern để tách cặp đó thành `i` và `&item`.
 
-`b' '` là **byte literal** (ký tự byte) biểu diễn dấu cách. Phần này chỉ xét ASCII (bảng mã ASCII), tức mỗi ký tự là một byte; xử lý UTF-8 đầy đủ sẽ bàn ở chương [Strings](08-05-strings.md).
+`b' '` là **byte literal** (ký tự byte) biểu diễn dấu cách. Phần này chỉ xét ASCII (bảng mã ASCII), tức mỗi ký tự là một byte; xử lý UTF-8 đầy đủ sẽ bàn ở chương [Strings](09-05-strings.md).
 
 ## Vấn đề của chỉ số
 

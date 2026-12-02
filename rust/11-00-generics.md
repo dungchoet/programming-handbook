@@ -54,14 +54,14 @@ Generic áp dụng đúng ý tưởng này ở mức kiểu: thay giá trị c�
 
 ## Nội dung chương
 
-- [Generic Functions](10-01-generic-functions.md)
-- [Generic Structs, Enums, and Methods](10-02-generic-structs-enums-and-methods.md)
-- [Defining Traits](10-03-defining-traits.md)
-- [Default Implementations](10-04-default-implementations.md)
-- [Traits as Parameters](10-05-traits-as-parameters.md)
-- [Returning impl Trait](10-06-returning-impl-trait.md)
-- [Lifetime Annotations](10-07-lifetime-annotations.md)
-- [Lifetime Elision and 'static](10-08-lifetime-elision-and-static.md)
+- [Generic Functions](11-01-generic-functions.md)
+- [Generic Structs, Enums, and Methods](11-02-generic-structs-enums-and-methods.md)
+- [Defining Traits](11-03-defining-traits.md)
+- [Default Implementations](11-04-default-implementations.md)
+- [Traits as Parameters](11-05-traits-as-parameters.md)
+- [Returning impl Trait](11-06-returning-impl-trait.md)
+- [Lifetime Annotations](11-07-lifetime-annotations.md)
+- [Lifetime Elision and 'static](11-08-lifetime-elision-and-static.md)
 
 ## Nguồn
 

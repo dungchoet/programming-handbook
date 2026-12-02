@@ -18,12 +18,12 @@ Có hai loại test:
 
 ## Nội dung chương
 
-- [Writing Test Functions](11-01-writing-test-functions.md)
-- [Assertions](11-02-assertions.md)
-- [Testing Panics and Results](11-03-testing-panics-and-results.md)
-- [Running Tests](11-04-running-tests.md)
-- [Unit Tests](11-05-unit-tests.md)
-- [Integration Tests](11-06-integration-tests.md)
+- [Writing Test Functions](12-01-writing-test-functions.md)
+- [Assertions](12-02-assertions.md)
+- [Testing Panics and Results](12-03-testing-panics-and-results.md)
+- [Running Tests](12-04-running-tests.md)
+- [Unit Tests](12-05-unit-tests.md)
+- [Integration Tests](12-06-integration-tests.md)
 
 ## Nguồn
 

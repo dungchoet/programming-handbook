@@ -15,10 +15,10 @@ Với lỗi có thể phục hồi, ta dùng kiểu `Result<T, E>`. Với lỗi 
 
 ## Nội dung chương
 
-- [Unrecoverable Errors with panic!](09-01-unrecoverable-errors-with-panic.md): dừng chương trình, unwinding và backtrace.
-- [Recoverable Errors with Result](09-02-recoverable-errors-with-result.md): kiểu `Result`, `match`, `unwrap` và `expect`.
-- [Propagating Errors](09-03-propagating-errors.md): toán tử `?` và cách trả lỗi về cho bên gọi.
-- [To panic! or Not to panic!](09-04-to-panic-or-not-to-panic.md): khi nào nên dừng, khi nào nên trả `Result`.
+- [Unrecoverable Errors with panic!](10-01-unrecoverable-errors-with-panic.md): dừng chương trình, unwinding và backtrace.
+- [Recoverable Errors with Result](10-02-recoverable-errors-with-result.md): kiểu `Result`, `match`, `unwrap` và `expect`.
+- [Propagating Errors](10-03-propagating-errors.md): toán tử `?` và cách trả lỗi về cho bên gọi.
+- [To panic! or Not to panic!](10-04-to-panic-or-not-to-panic.md): khi nào nên dừng, khi nào nên trả `Result`.
 
 ## Ghi nhớ
 

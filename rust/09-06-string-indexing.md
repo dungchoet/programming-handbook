@@ -58,7 +58,7 @@ end byte index 1 is not a char boundary; it is inside 'З' (bytes 0..2 of string
 
 **Char boundary** là vị trí byte nằm giữa hai ký tự hợp lệ. Cắt tại vị trí không phải char boundary sẽ tạo ra chuỗi không hợp lệ, nên Rust panic thay vì trả kết quả sai. Vì vậy cần cẩn thận khi cắt chuỗi bằng range; thao tác này có thể làm sập chương trình.
 
-Muốn xử lý từng phần của chuỗi một cách tường minh, nên duyệt bằng `chars` hoặc `bytes`: xem [Iterating Over Strings](08-07-iterating-over-strings.md).
+Muốn xử lý từng phần của chuỗi một cách tường minh, nên duyệt bằng `chars` hoặc `bytes`: xem [Iterating Over Strings](09-07-iterating-over-strings.md).
 
 ## Nguồn
 
