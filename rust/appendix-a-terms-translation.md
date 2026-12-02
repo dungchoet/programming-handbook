@@ -8,20 +8,29 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | allocator                                     | bộ cấp phát                              |
 | AND logic / OR logic                          | phép AND logic / phép OR logic           |
 | argument                                      | đối số                                   |
+| arm                                           | nhánh                                    |
 | array                                         | mảng                                     |
 | ASLR (Address Space Layout Randomization)     | ngẫu nhiên hóa bố cục không gian địa chỉ |
 | associated                                    | liên kết                                 |
 | attribute                                     | thuộc tính                               |
+| block                                         | khối mã                                  |
 | boolean                                       | luận lý                                  |
 | borrow                                        | mượn                                     |
+| branch                                        | rẽ nhánh                                 |
+| break                                         | thoát vòng lặp                           |
 | buffer overflow                               | tràn bộ đệm                              |
 | clone                                         | sao chép độc lập                         |
 | closure                                       | giữ nguyên "closure"                     |
 | codepoint                                     | điểm mã                                  |
+| collection                                    | tập hợp                                  |
+| comment                                       | chú thích                                |
 | compile time                                  | thời điểm biên dịch                      |
 | compiler                                      | trình biên dịch                          |
 | compound                                      | hợp nhất                                 |
+| condition                                     | điều kiện                                |
 | constant                                      | hằng số                                  |
+| continue                                      | bỏ qua phần còn lại của lần lặp          |
+| control flow                                  | luồng điều khiển                         |
 | copy                                          | sao chép                                 |
 | crash                                         | sập chương trình                         |
 | CWE (Common Weakness Enumeration)             | danh mục các điểm yếu phổ biến           |
@@ -35,8 +44,11 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | doc comment                                   | chú thích tài liệu                       |
 | double free                                   | giải phóng hai lần                       |
 | drop                                          | huỷ                                      |
+| else                                          | ngược lại                                |
+| else if                                       | ngược lại nếu                            |
 | expression                                    | biểu thức                                |
 | floating-point                                | số thực dấu phẩy động                    |
+| for                                           | với mỗi                                  |
 | fragmentation                                 | phân mảnh                                |
 | free                                          | giải phóng                               |
 | function                                      | hàm                                      |
@@ -46,16 +58,22 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | heap                                          | vùng nhớ động                            |
 | heap manager                                  | bộ quản lý heap                          |
 | higher-ranked                                 | bậc cao                                  |
+| if                                            | nếu                                      |
 | immutable                                     | bất biến                                 |
 | index                                         | chỉ số                                   |
 | integer                                       | số nguyên                                |
 | integer overflow                              | tràn số nguyên                           |
+| iteration                                     | lần lặp                                  |
+| label                                         | nhãn                                     |
 | lifetime                                      | vòng đời                                 |
 | LIFO (Last In, First Out)                     | vào sau, ra trước                        |
 | linked list                                   | danh sách liên kết                       |
 | lint                                          | giữ nguyên "lint"                        |
 | literal                                       | giá trị viết trực tiếp                   |
+| loop                                          | vòng lặp                                 |
+| loop body                                     | thân vòng lặp                            |
 | macro                                         | giữ nguyên "macro"                       |
+| match                                         | so khớp                                  |
 | memory allocation                             | cấp phát bộ nhớ                          |
 | memory leak                                   | rò rỉ bộ nhớ                             |
 | metavariable                                  | biến meta                                |
@@ -65,6 +83,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | mutability                                    | tính khả biến                            |
 | mutable                                       | khả biến                                 |
 | namespace                                     | không gian tên                           |
+| nested loop                                   | vòng lặp lồng nhau                       |
 | never type                                    | kiểu rỗng                                |
 | null pointer                                  | con trỏ null                             |
 | null terminator                               | ký tự kết thúc chuỗi (`'\0'`)            |
@@ -82,6 +101,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | raw pointer                                   | con trỏ thô                              |
 | reference                                     | tham chiếu                               |
 | return                                        | trả về                                   |
+| rev                                           | đảo ngược                                |
 | runtime                                       | thời điểm chạy                           |
 | scalar                                        | vô hướng                                 |
 | scope                                         | phạm vi                                  |
@@ -110,4 +130,5 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | unsigned                                      | không dấu                                |
 | use-after-free                                | dùng sau khi giải phóng                  |
 | vector                                        | giữ nguyên "vector"                      |
+| while                                         | trong khi                                |
 | zero-width                                    | không độ rộng                            |
