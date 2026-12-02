@@ -12,7 +12,9 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | array                                         | mảng                                     |
 | ASLR (Address Space Layout Randomization)     | ngẫu nhiên hóa bố cục không gian địa chỉ |
 | associated                                    | liên kết                                 |
+| associated function                           | hàm liên kết                             |
 | attribute                                     | thuộc tính                               |
+| automatic referencing and dereferencing       | tự động tham chiếu và giải tham chiếu    |
 | block                                         | khối mã                                  |
 | boolean                                       | luận lý                                  |
 | borrow                                        | mượn                                     |
@@ -29,6 +31,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | compound                                      | hợp nhất                                 |
 | condition                                     | điều kiện                                |
 | constant                                      | hằng số                                  |
+| constructor                                   | hàm khởi tạo                             |
 | continue                                      | bỏ qua phần còn lại của lần lặp          |
 | control flow                                  | luồng điều khiển                         |
 | copy                                          | sao chép                                 |
@@ -40,13 +43,17 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | debugger                                      | trình gỡ lỗi                             |
 | deep copy                                     | sao chép sâu                             |
 | dereference                                   | giải tham chiếu                          |
+| derive                                        | dẫn xuất (tự sinh cài đặt trait)         |
 | destructuring                                 | tách cấu trúc                            |
 | doc comment                                   | chú thích tài liệu                       |
+| dot notation                                  | ký pháp dấu chấm                         |
 | double free                                   | giải phóng hai lần                       |
 | drop                                          | huỷ                                      |
 | else                                          | ngược lại                                |
 | else if                                       | ngược lại nếu                            |
 | expression                                    | biểu thức                                |
+| field                                         | trường                                   |
+| field init shorthand                          | viết tắt khởi tạo trường                 |
 | floating-point                                | số thực dấu phẩy động                    |
 | for                                           | với mỗi                                  |
 | fragmentation                                 | phân mảnh                                |
@@ -54,13 +61,16 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | function                                      | hàm                                      |
 | garbage collector                             | bộ thu gom rác                           |
 | generic                                       | tổng quát                                |
+| getter                                        | phương thức truy xuất                    |
 | hard-code                                     | viết cứng giá trị                        |
 | heap                                          | vùng nhớ động                            |
 | heap manager                                  | bộ quản lý heap                          |
 | higher-ranked                                 | bậc cao                                  |
 | if                                            | nếu                                      |
 | immutable                                     | bất biến                                 |
+| impl block                                    | khối triển khai (`impl`)                 |
 | index                                         | chỉ số                                   |
+| instance                                      | thể hiện                                 |
 | integer                                       | số nguyên                                |
 | integer overflow                              | tràn số nguyên                           |
 | iteration                                     | lần lặp                                  |
@@ -78,6 +88,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | memory leak                                   | rò rỉ bộ nhớ                             |
 | metavariable                                  | biến meta                                |
 | method                                        | phương thức                              |
+| method syntax                                 | cú pháp phương thức                      |
 | mismatched types                              | kiểu không khớp                          |
 | move                                          | chuyển quyền sở hữu                      |
 | mutability                                    | tính khả biến                            |
@@ -87,6 +98,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | never type                                    | kiểu rỗng                                |
 | null pointer                                  | con trỏ null                             |
 | null terminator                               | ký tự kết thúc chuỗi (`'\0'`)            |
+| object                                        | đối tượng                                |
 | out of bounds                                 | ngoài phạm vi                            |
 | outer / inner                                 | ngoài / trong                            |
 | overload                                      | nạp chồng                                |
@@ -99,6 +111,8 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | RAII (Resource Acquisition Is Initialization) | thu hồi tài nguyên gắn với vòng đời biến |
 | range                                         | khoảng                                   |
 | raw pointer                                   | con trỏ thô                              |
+| receiver                                      | đối tượng nhận                           |
+| refactor                                      | tái cấu trúc                             |
 | reference                                     | tham chiếu                               |
 | return                                        | trả về                                   |
 | rev                                           | đảo ngược                                |
@@ -116,16 +130,23 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | standard library                              | thư viện chuẩn                           |
 | statement                                     | câu lệnh                                 |
 | statically typed                              | định kiểu tĩnh                           |
+| stderr (standard error)                       | luồng lỗi chuẩn                          |
+| stdout (standard output)                      | luồng xuất chuẩn                         |
 | string literal                                | chuỗi ký tự cố định                      |
+| struct / structure                            | cấu trúc                                 |
+| struct update syntax                          | cú pháp cập nhật struct                  |
+| template                                      | bản mẫu                                  |
 | thread                                        | luồng                                    |
 | trait                                         | giữ nguyên "trait"                       |
 | tuple                                         | giữ nguyên "tuple"                       |
+| tuple struct                                  | cấu trúc tuple                           |
 | turbofish                                     | giữ nguyên "turbofish"                   |
 | two's complement                              | bù hai                                   |
 | two's complement wrapping                     | quấn vòng bù hai                         |
 | undefined behavior                            | hành vi không xác định                   |
 | Unicode scalar value                          | giá trị vô hướng Unicode                 |
 | unit                                          | kiểu đơn vị                              |
+| unit-like struct                              | cấu trúc kiểu đơn vị                     |
 | unsafe                                        | khối mã không được kiểm tra an toàn      |
 | unsigned                                      | không dấu                                |
 | use-after-free                                | dùng sau khi giải phóng                  |
