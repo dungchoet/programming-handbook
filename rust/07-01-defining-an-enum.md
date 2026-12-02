@@ -9,7 +9,7 @@ enum IpAddrKind {
 }
 ```
 
-`IpAddrKind` giờ là kiểu dữ liệu tùy chỉnh dùng được ở nơi khác. `V4` và `V6` là các **variant** (biến thể).
+`IpAddrKind` giờ là kiểu dữ liệu tùy chỉnh dùng được ở nơi khác. `V4` và `V6` là các **variant**.
 
 ## Tạo giá trị
 
@@ -57,7 +57,7 @@ let home = IpAddr::V4(String::from("127.0.0.1"));
 let loopback = IpAddr::V6(String::from("::1"));
 ```
 
-Tên variant đồng thời là **constructor** (hàm khởi tạo) tự sinh: `IpAddr::V4(...)` là lời gọi hàm nhận `String` và trả về `IpAddr`.
+Tên variant đồng thời là **constructor** tự sinh: `IpAddr::V4(...)` là lời gọi hàm nhận `String` và trả về `IpAddr`.
 
 ## Mỗi variant một kiểu dữ liệu
 

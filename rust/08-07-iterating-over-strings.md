@@ -4,7 +4,7 @@ Cách tốt nhất để xử lý các phần của chuỗi là nói rõ muốn 
 
 ## Theo ký tự
 
-Method `chars` trả về từng **Unicode scalar value** (kiểu `char`):
+Method `chars` trả về từng **Unicode scalar value** kiểu `char`:
 
 ```rust
 for c in "Зд".chars() {

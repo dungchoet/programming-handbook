@@ -22,7 +22,7 @@ fn value_in_cents(coin: Coin) -> u8 {
 
 ## Cấu trúc một arm
 
-Mỗi **arm** (nhánh) gồm hai phần: pattern và đoạn code, phân cách bằng `=>`. Các arm phân cách bằng dấu phẩy.
+Mỗi **arm** gồm hai phần: pattern và đoạn code, phân cách bằng `=>`. Các arm phân cách bằng dấu phẩy.
 
 - `match` theo sau là biểu thức cần so khớp, ở đây là `coin`.
 - Khác `if`, điều kiện của `match` không bắt buộc là `bool`; có thể là bất kỳ kiểu nào.

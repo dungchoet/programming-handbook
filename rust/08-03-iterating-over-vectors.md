@@ -24,7 +24,7 @@ fn main() {
 }
 ```
 
-`i` là `&mut i32`, nên phải **dereference** (giải tham chiếu) bằng `*` để lấy giá trị bên trong trước khi dùng `+=`.
+`i` là `&mut i32`, nên phải **dereference** bằng `*` để lấy giá trị bên trong trước khi dùng `+=`.
 
 Duyệt an toàn nhờ quy tắc của borrow checker. Không thể thêm hoặc xóa phần tử trong thân vòng lặp: vòng lặp đang giữ tham chiếu tới vector, nên việc sửa cấu trúc vector sẽ bị compiler từ chối.
 

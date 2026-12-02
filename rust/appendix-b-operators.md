@@ -63,10 +63,10 @@ Phụ lục tập hợp toán tử và ký hiệu của Rust để tra cứu, t�
 | `.`     | `expr.ident`                                     | Truy cập trường                                      | —            |
 | `.`     | `expr.ident(expr, ...)`                          | Gọi phương thức                                      | —            |
 | `.`     | `expr.0`, `expr.1`                               | Truy cập phần tử tuple                               | —            |
-| `..`    | `..`, `expr..`, `..expr`, `expr..expr`           | range (khoảng) không gồm đầu phải                    | `PartialOrd` |
+| `..`    | `..`, `expr..`, `..expr`, `expr..expr`           | range không gồm đầu phải                    | `PartialOrd` |
 | `..=`   | `..=expr`, `expr..=expr`                         | Khoảng gồm cả đầu phải                               | `PartialOrd` |
 | `..`    | `..expr`                                         | Cú pháp cập nhật struct                              | —            |
-| `..`    | `variant(x, ..)`, `struct_type { x, .. }`        | Pattern (mẫu) "bỏ qua phần còn lại"                  | —            |
+| `..`    | `variant(x, ..)`, `struct_type { x, .. }`        | Pattern "bỏ qua phần còn lại"                  | —            |
 | `...`   | `expr...expr`                                    | Pattern khoảng gồm hai đầu, đã lỗi thời (dùng `..=`) | —            |
 | `->`    | `fn(...) -> type`, `\|...\| -> type`             | Kiểu trả về của hàm và closure                       | —            |
 | `=>`    | `pat => expr`                                    | Một phần của nhánh `match`                           | —            |
@@ -88,7 +88,7 @@ Phụ lục tập hợp toán tử và ký hiệu của Rust để tra cứu, t�
 
 | Ký hiệu                           | Ý nghĩa                                                         |
 | --------------------------------- | --------------------------------------------------------------- |
-| `'ident`                          | Tên lifetime (vòng đời) hoặc nhãn vòng lặp                      |
+| `'ident`                          | Tên lifetime hoặc nhãn vòng lặp                                 |
 | `1u8`, `2i32`, `3.0f64`, `4usize` | Số có hậu tố chỉ định kiểu                                      |
 | `"..."`                           | Chuỗi                                                           |
 | `r"..."`, `r#"..."#`              | Chuỗi thô, không xử lý ký tự escape                             |

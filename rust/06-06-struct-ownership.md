@@ -2,7 +2,7 @@
 
 Trong định nghĩa `User`, các field dùng `String` (kiểu sở hữu) chứ không dùng `&str` (chuỗi tham chiếu). Đây là lựa chọn có chủ đích: mỗi instance sở hữu toàn bộ dữ liệu của nó, và dữ liệu còn hợp lệ chừng nào cả struct còn hợp lệ.
 
-Struct cũng có thể lưu tham chiếu tới dữ liệu do nơi khác sở hữu, nhưng phải khai báo **lifetime** (vòng đời) để compiler biết dữ liệu được tham chiếu sống ít nhất bằng struct:
+Struct cũng có thể lưu tham chiếu tới dữ liệu do nơi khác sở hữu, nhưng phải khai báo **lifetime** để compiler biết dữ liệu được tham chiếu sống ít nhất bằng struct:
 
 ```rust
 struct User {

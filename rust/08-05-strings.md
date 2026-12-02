@@ -1,6 +1,6 @@
 # Strings
 
-Rust chỉ có một kiểu **string** (chuỗi) trong ngôn ngữ lõi: **string slice** (lát cắt chuỗi) `str`, thường gặp ở dạng mượn `&str`. Còn `String` do thư viện chuẩn cung cấp: kiểu chuỗi **có thể tăng kích thước, khả biến, sở hữu dữ liệu** và mã hóa UTF-8. Cả `String` và `&str` đều là UTF-8.
+Rust chỉ có một kiểu **string** (chuỗi) trong ngôn ngữ lõi: **string slice** `str`, thường gặp ở dạng mượn `&str`. Còn `String` do thư viện chuẩn cung cấp: kiểu chuỗi **có thể tăng kích thước, khả biến, sở hữu dữ liệu** và mã hóa UTF-8. Cả `String` và `&str` đều là UTF-8.
 
 `String` thực chất là **wrapper** (lớp bọc) quanh `Vec<u8>` với các bảo đảm và ràng buộc thêm, nên nhiều thao tác giống vector.
 
@@ -63,7 +63,7 @@ Toán tử `+` gọi method `add` có dạng `fn add(self, s: &str) -> String`:
 
 - `s1` bị move vì `self` không có `&`.
 - `s2` được truyền bằng tham chiếu, nên vẫn dùng được.
-- `&String` được compiler chuyển thành `&str` nhờ **deref coercion** (ép giải tham chiếu tự động).
+- `&String` được compiler chuyển thành `&str` nhờ **deref coercion**.
 
 Nối nhiều chuỗi bằng `+` sẽ khó đọc:
 

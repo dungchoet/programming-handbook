@@ -1,6 +1,6 @@
 # Hash Maps
 
-**Hash map** (bảng băm) (`HashMap<K, V>`) lưu ánh xạ từ **key** (khóa) kiểu `K` sang **value** (giá trị) kiểu `V`, dùng một **hash function** (hàm băm) để quyết định vị trí trong bộ nhớ. Cấu trúc này còn có tên gọi khác tùy ngôn ngữ, nhưng cách dùng thì tương tự nhau.
+**Hash map** (`HashMap<K, V>`) lưu ánh xạ từ **key** (khóa) kiểu `K` sang **value** (giá trị) kiểu `V`, dùng một **hash function** (hàm băm) để quyết định vị trí trong bộ nhớ. Cấu trúc này còn có tên gọi khác tùy ngôn ngữ, nhưng cách dùng thì tương tự nhau.
 
 Hash map hữu ích khi muốn tra cứu dữ liệu bằng khóa thay vì chỉ số. Ví dụ, lưu điểm của từng đội bóng với khóa là tên đội.
 
