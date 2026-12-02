@@ -9,3 +9,21 @@ Mỗi giá trị trong chương trình đều phải nằm ở đâu đó trong 
 Cuối cùng, giới thiệu sơ lược [cách Rust quản lý bộ nhớ](00-04-memory-in-rust.md).
 
 Các ví dụ minh họa dùng ngôn ngữ C để thấy vấn đề gốc, rồi so sánh với cách Rust xử lý.
+
+## Cài đặt
+
+### Cài Rust trên máy
+
+Rust được cài và quản lý bằng `rustup`, công cụ dòng lệnh quản lý phiên bản Rust cùng các công cụ đi kèm. Mở [Rust](https://rust-lang.org/tools/install/) và làm theo hướng dẫn cho hệ điều hành.
+
+### Dùng trình duyệt web
+
+Nếu chưa muốn cài, có thể chạy thử ngay trên web:
+
+- [OneCompiler](https://onecompiler.com/): chọn C hoặc Rust, dán code rồi bấm nút chạy. Cách này tiện để chạy các ví dụ C ở chương này.
+- [Rust Playground](https://play.rust-lang.org/): môi trường thử Rust trên trình duyệt chính thức từ nhà phát hành.
+
+## Nguồn
+
+- [The Rust Book](https://doc.rust-lang.org/book/ch01-01-installation.html)
+- [Rust](https://rust-lang.org/tools/install/)

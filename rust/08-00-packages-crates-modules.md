@@ -6,12 +6,12 @@ Module cũng cho phép **encapsulation** (đóng gói): code bên ngoài gọi c
 
 Hệ thống này gồm bốn khái niệm:
 
-| Khái niệm | Vai trò |
-| --- | --- |
-| **Package** (gói) | Tính năng của Cargo để build, test và chia sẻ crate |
-| **Crate** (gói thư viện) | Cây module tạo ra một thư viện hoặc chương trình chạy được |
-| **Module** (mô-đun) và `use` | Kiểm soát cách tổ chức, phạm vi và tính riêng tư của path |
-| **Path** (đường dẫn) | Cách gọi tên một **item** (mục) như struct, hàm hay module |
+| Khái niệm                    | Vai trò                                                     |
+| ---------------------------- | ----------------------------------------------------------- |
+| **Package** (gói)            | Tính năng của Cargo để biên dịch, kiểm thử và chia sẻ crate |
+| **Crate** (gói thư viện)     | Cây module tạo ra một thư viện hoặc chương trình chạy được  |
+| **Module** (mô-đun) và `use` | Kiểm soát cách tổ chức, phạm vi và tính riêng tư của path   |
+| **Path** (đường dẫn)         | Cách gọi tên một **item** (mục) như struct, hàm hay module  |
 
 Chương này gồm:
 
@@ -24,17 +24,17 @@ Chương này gồm:
 
 ## Ghi nhớ
 
-| Cú pháp | Công dụng |
-| --- | --- |
-| `cargo new ten` | Tạo package mới |
-| `mod ten { ... }` | Khai báo module với thân nằm ngay trong tệp hiện tại |
-| `mod ten;` | Khai báo module, nội dung nằm ở tệp khác |
-| `pub mod ten` | Module công khai cho module cha và bên ngoài |
-| `crate::...` | Đường dẫn tuyệt đối tính từ gốc crate |
+| Cú pháp                   | Công dụng                                                   |
+| ------------------------- | ----------------------------------------------------------- |
+| `cargo new ten`           | Tạo package mới                                             |
+| `mod ten { ... }`         | Khai báo module với thân nằm ngay trong tệp hiện tại        |
+| `mod ten;`                | Khai báo module, nội dung nằm ở tệp khác                    |
+| `pub mod ten`             | Module công khai cho module cha và bên ngoài                |
+| `crate::...`              | Đường dẫn tuyệt đối tính từ gốc crate                       |
 | `self::...`, `super::...` | Đường dẫn tương đối tính từ module hiện tại hoặc module cha |
-| `use path;` | Đưa tên vào phạm vi hiện tại |
-| `pub use path;` | Tái xuất tên cho code bên ngoài dùng |
-| `use path::*;` | Đưa mọi item công khai của path vào phạm vi |
+| `use path;`               | Đưa tên vào phạm vi hiện tại                                |
+| `pub use path;`           | Tái xuất tên cho code bên ngoài dùng                        |
+| `use path::*;`            | Đưa mọi item công khai của path vào phạm vi                 |
 
 ## Nguồn
 

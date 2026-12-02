@@ -19,16 +19,16 @@ Chương này gồm:
 
 ## Ghi nhớ
 
-| Cú pháp                             | Công dụng                                      |
-| ----------------------------------- | ---------------------------------------------- |
-| `enum Ten { A, B }`                 | Định nghĩa enum với các variant                |
-| `Ten::A`                            | Tạo giá trị của một variant                    |
-| `Ten::A(data)`                      | Variant mang dữ liệu                           |
-| `Option<T>`                         | Có giá trị (`Some`) hoặc không có (`None`)     |
-| `match value { pattern => code }`   | So khớp; chạy arm đầu tiên khớp                |
-| `_`                                 | Pattern bắt tất cả, không ràng buộc giá trị    |
-| `if let pattern = expr`             | Xử lý gọn một pattern                          |
-| `let pattern = expr else { ... };`  | Ràng buộc nếu khớp, nếu không thì thoát sớm    |
+| Cú pháp                            | Công dụng                                   |
+| ---------------------------------- | ------------------------------------------- |
+| `enum Ten { A, B }`                | Định nghĩa enum với các variant             |
+| `Ten::A`                           | Tạo giá trị của một variant                 |
+| `Ten::A(data)`                     | Variant mang dữ liệu                        |
+| `Option<T>`                        | Có giá trị (`Some`) hoặc không có (`None`)  |
+| `match value { pattern => code }`  | So khớp; chạy arm đầu tiên khớp             |
+| `_`                                | Pattern bắt tất cả, không ràng buộc giá trị |
+| `if let pattern = expr`            | Xử lý gọn một pattern                       |
+| `let pattern = expr else { ... };` | Ràng buộc nếu khớp, nếu không thì thoát sớm |
 
 ## Nguồn
 

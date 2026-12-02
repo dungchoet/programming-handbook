@@ -24,12 +24,12 @@ Chương này gồm:
 
 ## Ghi nhớ
 
-| Tình huống                        | Điều xảy ra                         |
-| --------------------------------- | ----------------------------------- |
-| Gán hoặc truyền kiểu không `Copy` | Move: biến cũ hết hiệu lực          |
-| Gán hoặc truyền kiểu `Copy`       | Chép giá trị: biến cũ vẫn dùng được |
-| Gọi `clone`                       | Tạo bản sao độc lập                 |
-| Chủ sở hữu ra khỏi phạm vi        | Giá trị bị drop                     |
+| Tình huống                        | Điều xảy ra                             |
+| --------------------------------- | --------------------------------------- |
+| Gán hoặc truyền kiểu không `Copy` | Move: biến cũ hết hiệu lực              |
+| Gán hoặc truyền kiểu `Copy`       | Chép giá trị: biến cũ vẫn dùng được     |
+| Gọi `clone`                       | Tạo bản sao độc lập                     |
+| Chủ sở hữu ra khỏi phạm vi        | Giá trị bị drop                         |
 | Dùng `&` hoặc `&mut`              | Mượn giá trị, không chuyển quyền sở hữu |
 
 ## Nguồn

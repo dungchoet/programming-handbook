@@ -10,11 +10,11 @@ Mỗi collection có chi phí và điểm mạnh riêng; chọn loại phù hợ
 
 ## Ghi nhớ
 
-| Collection      | Lưu trữ                         | Truy cập                            |
-| --------------- | ------------------------------- | ----------------------------------- |
-| `Vec<T>`        | Nhiều giá trị cùng kiểu         | Theo chỉ số hoặc method `get`       |
-| `String`        | Văn bản UTF-8                   | Không theo chỉ số; slice hoặc duyệt |
-| `HashMap<K, V>` | Các cặp khóa-giá trị            | Theo khóa                           |
+| Collection      | Lưu trữ                 | Truy cập                            |
+| --------------- | ----------------------- | ----------------------------------- |
+| `Vec<T>`        | Nhiều giá trị cùng kiểu | Theo chỉ số hoặc method `get`       |
+| `String`        | Văn bản UTF-8           | Không theo chỉ số; slice hoặc duyệt |
+| `HashMap<K, V>` | Các cặp khóa-giá trị    | Theo khóa                           |
 
 ## Nguồn
 

@@ -2,10 +2,10 @@
 
 Để gọi một item trong cây module, Rust dùng **path** (đường dẫn), tương tự cách hệ thống tệp dùng đường dẫn để chỉ tới một tệp. Có hai loại path:
 
-| Loại | Bắt đầu bằng | Ví dụ |
-| --- | --- | --- |
+| Loại                                    | Bắt đầu bằng                                                    | Ví dụ                                             |
+| --------------------------------------- | --------------------------------------------------------------- | ------------------------------------------------- |
 | **Absolute path** (đường dẫn tuyệt đối) | `crate` với code trong crate hiện tại, hoặc tên crate bên ngoài | `crate::front_of_house::hosting::add_to_waitlist` |
-| **Relative path** (đường dẫn tương đối) | `self`, `super`, hoặc một tên trong module hiện tại | `front_of_house::hosting::add_to_waitlist` |
+| **Relative path** (đường dẫn tương đối) | `self`, `super`, hoặc một tên trong module hiện tại             | `front_of_house::hosting::add_to_waitlist`        |
 
 Sau phần bắt đầu, path gồm một hoặc nhiều tên cách nhau bằng `::`.
 

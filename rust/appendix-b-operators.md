@@ -63,10 +63,10 @@ Phụ lục tập hợp toán tử và ký hiệu của Rust để tra cứu, t�
 | `.`     | `expr.ident`                                     | Truy cập trường                                      | —            |
 | `.`     | `expr.ident(expr, ...)`                          | Gọi phương thức                                      | —            |
 | `.`     | `expr.0`, `expr.1`                               | Truy cập phần tử tuple                               | —            |
-| `..`    | `..`, `expr..`, `..expr`, `expr..expr`           | range không gồm đầu phải                    | `PartialOrd` |
+| `..`    | `..`, `expr..`, `..expr`, `expr..expr`           | range không gồm đầu phải                             | `PartialOrd` |
 | `..=`   | `..=expr`, `expr..=expr`                         | Khoảng gồm cả đầu phải                               | `PartialOrd` |
 | `..`    | `..expr`                                         | Cú pháp cập nhật struct                              | —            |
-| `..`    | `variant(x, ..)`, `struct_type { x, .. }`        | Pattern "bỏ qua phần còn lại"                  | —            |
+| `..`    | `variant(x, ..)`, `struct_type { x, .. }`        | Pattern "bỏ qua phần còn lại"                        | —            |
 | `...`   | `expr...expr`                                    | Pattern khoảng gồm hai đầu, đã lỗi thời (dùng `..=`) | —            |
 | `->`    | `fn(...) -> type`, `\|...\| -> type`             | Kiểu trả về của hàm và closure                       | —            |
 | `=>`    | `pat => expr`                                    | Một phần của nhánh `match`                           | —            |

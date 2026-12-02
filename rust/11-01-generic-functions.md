@@ -36,7 +36,7 @@ fn largest_char(list: &[char]) -> &char {
 fn largest<T>(list: &[T]) -> &T {
 ```
 
-Đọc là: "hàm `largest` generic trên một kiểu `T` nào đó". Hàm nhận một **slice** các giá trị kiểu `T` và trả về tham chiếu tới một giá trị cùng kiểu `T`. Theo quy ước, tên tham số kiểu ngắn, thường một chữ cái, viết UpperCamelCase; `T` là lựa chọn phổ biến (viết tắt của *type*).
+Đọc là: "hàm `largest` generic trên một kiểu `T` nào đó". Hàm nhận một **slice** các giá trị kiểu `T` và trả về tham chiếu tới một giá trị cùng kiểu `T`. Theo quy ước, tên tham số kiểu ngắn, thường một chữ cái, viết UpperCamelCase; `T` là lựa chọn phổ biến (viết tắt của _type_).
 
 ## Chưa đủ để biên dịch
 

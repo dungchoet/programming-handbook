@@ -13,7 +13,7 @@ Có hai loại crate:
 
 ## Package
 
-**Package** (gói) là tập hợp một hoặc nhiều crate cung cấp một nhóm chức năng. Package chứa tệp `Cargo.toml` mô tả cách build các crate bên trong. Bản thân Cargo cũng là một package: nó gồm binary crate cho công cụ dòng lệnh và library crate mà binary đó phụ thuộc.
+**Package** (gói) là tập hợp một hoặc nhiều crate cung cấp một nhóm chức năng. Package chứa tệp `Cargo.toml` mô tả cách biên dịch các crate bên trong. Bản thân Cargo cũng là một package: nó gồm binary crate cho công cụ dòng lệnh và library crate mà binary đó phụ thuộc.
 
 Một package có thể chứa bao nhiêu binary crate cũng được, nhưng **tối đa một library crate**. Package phải có ít nhất một crate, dù là binary hay library.
 
@@ -35,17 +35,17 @@ Tệp `Cargo.toml` không nhắc tới `src/main.rs`; Cargo dựa vào quy ướ
 
 - `src/main.rs` là crate root của một binary crate trùng tên package.
 - Nếu thư mục package có `src/lib.rs`, package có thêm một library crate trùng tên, và `src/lib.rs` là crate root của nó.
-- Cargo đưa các tệp crate root này cho `rustc` để build thư viện hoặc chương trình.
+- Cargo đưa các tệp crate root này cho `rustc` để biên dịch thư viện hoặc chương trình.
 
 Package trong ví dụ chỉ có `src/main.rs`, nên chỉ có một binary crate tên `my-project`. Nếu có cả `src/main.rs` và `src/lib.rs`, package có hai crate: một binary và một library, cùng mang tên package.
 
 Muốn có nhiều binary crate, đặt các tệp trong thư mục `src/bin`: mỗi tệp ở đó là một binary crate riêng.
 
-| Tệp | Vai trò |
-| --- | --- |
-| `src/main.rs` | Crate root của binary crate |
-| `src/lib.rs` | Crate root của library crate (nếu có) |
-| `src/bin/*.rs` | Mỗi tệp là một binary crate riêng |
+| Tệp            | Vai trò                               |
+| -------------- | ------------------------------------- |
+| `src/main.rs`  | Crate root của binary crate           |
+| `src/lib.rs`   | Crate root của library crate (nếu có) |
+| `src/bin/*.rs` | Mỗi tệp là một binary crate riêng     |
 
 ## Nguồn
 

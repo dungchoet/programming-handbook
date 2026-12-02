@@ -1,6 +1,6 @@
-# While (trong khi)
+# While
 
-`while` (trong khi) kiểm tra **condition** trước mỗi lần lặp và chạy thân vòng lặp khi điều kiện còn đúng:
+`while` kiểm tra **condition** trước mỗi lần lặp và chạy thân vòng lặp khi điều kiện còn đúng:
 
 ```rust
 fn main() {

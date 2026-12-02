@@ -6,10 +6,10 @@
 
 Rust chia lỗi thành hai nhóm:
 
-| Loại | Ví dụ | Cách xử lý |
-| --- | --- | --- |
-| **Recoverable error** (lỗi có thể phục hồi) | Không tìm thấy tệp | Báo cho người dùng rồi thử lại |
-| **Unrecoverable error** (lỗi không thể phục hồi) | Truy cập ngoài cuối mảng | Dừng chương trình ngay |
+| Loại                                             | Ví dụ                    | Cách xử lý                     |
+| ------------------------------------------------ | ------------------------ | ------------------------------ |
+| **Recoverable error** (lỗi có thể phục hồi)      | Không tìm thấy tệp       | Báo cho người dùng rồi thử lại |
+| **Unrecoverable error** (lỗi không thể phục hồi) | Truy cập ngoài cuối mảng | Dừng chương trình ngay         |
 
 Với lỗi có thể phục hồi, ta dùng kiểu `Result<T, E>`. Với lỗi không thể phục hồi, ta dùng macro `panic!`.
 

@@ -19,15 +19,15 @@ Chương này gồm:
 
 ## Ghi nhớ
 
-| Cú pháp                              | Công dụng                                     |
-| ------------------------------------ | --------------------------------------------- |
-| `struct Ten { field: Kieu }`         | Định nghĩa struct có tên cho từng field       |
-| `Ten { field: value }`               | Tạo một instance                              |
-| `Ten { field, ..other }`             | Struct update syntax: lấy phần còn lại từ `other` |
-| `struct Ten(Kieu1, Kieu2);`          | Tuple struct: field không tên, chỉ có kiểu    |
-| `struct Ten;`                        | Unit-like struct: không có field              |
-| `impl Ten { fn f(&self) {} }`        | Khối `impl` chứa method và associated function |
-| `#[derive(Debug)]`                   | Tự sinh cài đặt trait `Debug` để in giá trị   |
+| Cú pháp                       | Công dụng                                         |
+| ----------------------------- | ------------------------------------------------- |
+| `struct Ten { field: Kieu }`  | Định nghĩa struct có tên cho từng field           |
+| `Ten { field: value }`        | Tạo một instance                                  |
+| `Ten { field, ..other }`      | Struct update syntax: lấy phần còn lại từ `other` |
+| `struct Ten(Kieu1, Kieu2);`   | Tuple struct: field không tên, chỉ có kiểu        |
+| `struct Ten;`                 | Unit-like struct: không có field                  |
+| `impl Ten { fn f(&self) {} }` | Khối `impl` chứa method và associated function    |
+| `#[derive(Debug)]`            | Tự sinh cài đặt trait `Debug` để in giá trị       |
 
 ## Nguồn
 
