@@ -39,6 +39,8 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | byte literal                                  | ký tự byte                                     |
 | capacity                                      | sức chứa                                       |
 | capture                                       | nắm giữ giá trị từ môi trường                  |
+| case-insensitive                              | không phân biệt chữ hoa chữ thường             |
+| case-sensitive                                | phân biệt chữ hoa chữ thường                   |
 | catch-all                                     | bắt tất cả                                     |
 | char boundary                                 | ranh giới ký tự                                |
 | child module                                  | module con                                     |
@@ -47,6 +49,8 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | codepoint                                     | điểm mã                                        |
 | coherence                                     | tính nhất quán                                 |
 | collection                                    | tập hợp                                        |
+| command line                                  | dòng lệnh                                      |
+| command line argument                         | đối số dòng lệnh                               |
 | comment                                       | chú thích                                      |
 | compile time                                  | thời điểm biên dịch                            |
 | compiler                                      | trình biên dịch                                |
@@ -86,12 +90,14 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | dot notation                                  | ký pháp dấu chấm                               |
 | double free                                   | giải phóng hai lần                             |
 | drop                                          | huỷ                                            |
+| dynamic                                       | động                                           |
 | else                                          | ngược lại                                      |
 | else if                                       | ngược lại nếu                                  |
 | encapsulation                                 | đóng gói                                       |
 | entry                                         | mục nhập                                       |
 | enum / enumeration                            | kiểu liệt kê                                   |
 | environment                                   | môi trường                                     |
+| environment variable                          | biến môi trường                                |
 | error handling                                | xử lý lỗi                                      |
 | exception                                     | ngoại lệ                                       |
 | exhaustive                                    | bao quát đầy đủ mọi trường hợp                 |
@@ -135,6 +141,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | integer overflow                              | tràn số nguyên                                 |
 | integration test                              | kiểm thử tích hợp                              |
 | invariant                                     | bất biến                                       |
+| I/O (input/output)                            | vào/ra dữ liệu                                 |
 | item                                          | mục (hàm, struct, module, ...)                 |
 | iteration                                     | lần lặp                                        |
 | iterator                                      | bộ lặp                                         |
@@ -201,6 +208,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | propagate                                     | lan truyền                                     |
 | public                                        | công khai                                      |
 | public API                                    | API công khai                                  |
+| query                                         | chuỗi cần tìm                                  |
 | question mark operator                        | toán tử `?`                                    |
 | race condition                                | điều kiện tranh chấp                           |
 | RAII (Resource Acquisition Is Initialization) | thu hồi tài nguyên gắn với vòng đời biến       |
@@ -208,6 +216,7 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | raw pointer                                   | con trỏ thô                                    |
 | receiver                                      | đối tượng nhận                                 |
 | recoverable error / unrecoverable error       | lỗi có thể phục hồi / lỗi không thể phục hồi   |
+| redirect                                      | chuyển hướng                                   |
 | re-export                                     | tái xuất                                       |
 | refactor                                      | tái cấu trúc                                   |
 | reference                                     | tham chiếu                                     |
@@ -242,7 +251,10 @@ Phụ lục tập hợp các thuật ngữ tiếng Anh xuất hiện trong sổ 
 | struct update syntax                          | cú pháp cập nhật struct                        |
 | syntactic sugar                               | đường cú pháp                                  |
 | template                                      | bản mẫu                                        |
+| terminal                                      | cửa sổ dòng lệnh                               |
 | test binary                                   | tệp thực thi kiểm thử                          |
+| test coverage                                 | độ bao phủ kiểm thử                            |
+| test-driven development (TDD)                 | phát triển hướng kiểm thử                      |
 | test runner                                   | bộ chạy kiểm thử                               |
 | thread                                        | luồng                                          |
 | trait                                         | giữ nguyên "trait"                             |

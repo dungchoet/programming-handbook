@@ -115,5 +115,12 @@
   - 13.4. [Iterator Adapters](rust/13-04-iterator-adapters.md)
   - 13.5. [Iterators in Practice](rust/13-05-iterators-in-practice.md)
   - 13.6. [Performance of Iterators](rust/13-06-performance-of-iterators.md)
+- **Chương 14.** [An I/O Project: Building a Command Line Program](rust/14-00-io-project.md)
+  - 14.1. [Accepting Command Line Arguments](rust/14-01-accepting-command-line-arguments.md)
+  - 14.2. [Reading a File](rust/14-02-reading-a-file.md)
+  - 14.3. [Refactoring to Improve Modularity and Error Handling](rust/14-03-improving-error-handling-and-modularity.md)
+  - 14.4. [Adding Functionality with Test-Driven Development](rust/14-04-testing-the-librarys-functionality.md)
+  - 14.5. [Working with Environment Variables](rust/14-05-working-with-environment-variables.md)
+  - 14.6. [Redirecting Errors to Standard Error](rust/14-06-writing-to-stderr-instead-of-stdout.md)
 
 ## [Svelte](svelte/SUMMARY.md)
